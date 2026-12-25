@@ -1,0 +1,14 @@
+id = adaptive_controls
+name = Controller & Keyboard UI
+description = Keep the original HUD with a desktop skill row and live button hints.
+version = 3
+author = chroisen2r
+adapter = 2
+default = off
+order = 11
+default_desktop = on
+default_web = on
+native_builtin = mod.c
+setting = mode choice auto "Input display" auto|touch|controller|keyboard
+setting = glyphs choice auto "Controller prompts" auto|xbox|playstation|nintendo
+setting = show_menu_prompts toggle on "Menu prompts" "Show Confirm and Back bindings in menus."

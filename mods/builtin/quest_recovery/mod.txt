@@ -1,0 +1,11 @@
+id = quest_recovery
+symbol = WINE_MOD_QUEST_RECOVERY
+name = Quest Recovery
+description = Review vetted replacements for missing quest items.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 20
+setting = review action - "Review recovery" "Review a missing quest item replacement before confirming." binding=quest_recovery
+native_builtin = mod.c

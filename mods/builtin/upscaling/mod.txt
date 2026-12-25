@@ -1,0 +1,11 @@
+id = upscaling
+symbol = WINE_MOD_UPSCALING
+name = Upscaling
+description = Sharper or smoother pixel art on big screens. Sharp filters fractional enlargement; Scale2x/Scale3x adjust matching sprite edges.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 20
+setting = filter choice 0 "Filter" "Sharp: fractional display scaling; unchanged at 1x/integer scales. Scale2x/Scale3x: matching edge smoothing." "Sharp|Scale2x|Scale3x|Scale2x smooth"
+native_builtin = mod.c

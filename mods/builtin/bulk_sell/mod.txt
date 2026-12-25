@@ -1,0 +1,10 @@
+id = bulk_sell
+name = Bulk sell
+description = Select equipment or whole stacks on the original Sell screen and confirm one sale. Protect quest items starts on. Turning it off permits bulk sales of required quest items.
+version = 3
+author = chroisen2r
+adapter = 2
+default = off
+order = 21
+native_builtin = mod.c
+setting = protect_quest_items toggle on "Protect quest items" "Keep required quest quantities and unique delivery items when bulk selling. Turning this off allows their sale."

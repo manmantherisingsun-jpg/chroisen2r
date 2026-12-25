@@ -1,0 +1,10 @@
+id = chro_monster_drops
+symbol = WINE_MOD_DROPS
+name = Chro drops from monsters
+description = Defeated monsters can add Chro. Uses the mod's own random.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 7
+script = main.lua

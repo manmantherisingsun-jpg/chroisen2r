@@ -1,0 +1,11 @@
+id = instant_strengthening
+symbol = WINE_MOD_INSTANT
+name = Instant strengthening
+description = Skip the animation; keep confirmation and results.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 0
+script = main.lua
+setting = protect_book_yes toggle off "Protect Book default" "No by default. Toggle to Yes for each new attempt." "No|Yes" legacy=protect_book_yes symbol=WINE_MOD_BOOK_YES

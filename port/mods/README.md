@@ -1,0 +1,12 @@
+# the mod loader
+
+this runs the mods in `mods/builtin/` on the port. [docs/modding.md](../../docs/modding.md) shows how to write one.
+
+- `port-mods.c`: finds mods, reads `mod.txt`, keeps `mods.dat`, and has the lists of ids it knows (`NATIVES`, `supported`, `scriptMods`)
+- `lua-mods.c`: runs `main.lua`
+- `hooks.c`, `game*.c`: the moments where the port asks mods, and the things mods may do to the game
+- `draw-*.c`, `menu-*.c`: hooks for the camera, minimap, death menu and settings
+- `input-*.c`: keyboard, controller and button hints
+- `replays/`: scripted runs for single mods
+
+with a mod off, its code isn't called. with all mods off, every hook hands back the original value.

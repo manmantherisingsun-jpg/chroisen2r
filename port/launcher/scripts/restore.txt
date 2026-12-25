@@ -1,0 +1,12 @@
+# Settings -> Restore 1 puts the newest backup back into saves/ (after backing up the current
+# saves, so the restore can be undone). The harness changes save0.dat first and compares afterwards.
+wait 5
+expect-screen play
+click Settings
+wait 3
+expect-screen settings
+click Restore 1
+wait 3
+expect Restored 3 save file(s) from backups/
+shot 10-restored.bmp
+quit

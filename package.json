@@ -1,0 +1,47 @@
+{
+  "name": "chroisen2r",
+  "version": "0.2.2",
+  "private": true,
+  "type": "module",
+  "description": "The Chronicles of Chroisen 2 as readable C, and a port that runs it. Bring your own 1.0.6 APK.",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@11.26.0",
+  "scripts": {
+    "decomp:setup": "node --import tsx tools/src/decomp-setup.ts",
+    "decomp:score": "node --import tsx tools/src/match-score.ts",
+    "decomp:relink": "node --import tsx tools/src/relink.ts",
+    "decomp:check": "node --import tsx tools/src/decomp-check.ts",
+    "decomp:verify": "pnpm decomp:score && pnpm decomp:relink && pnpm decomp:check",
+    "port:build": "node --import tsx tools/src/port-build.ts build",
+    "port:replay": "node --import tsx tools/src/port-build.ts replay",
+    "port:run": "node --import tsx tools/src/port-build.ts run",
+    "port:soak": "node --import tsx tools/src/port-build.ts soak",
+    "port:launcher-check": "node --import tsx tools/src/port-build.ts launcher-check",
+    "port:android:build": "node --import tsx tools/src/port-android.ts build",
+    "port:android:verify": "node --import tsx tools/src/port-android.ts verify",
+    "android:setup": "node --import tsx tools/src/android-setup.ts",
+    "docs:art": "node --import tsx tools/src/docs-art.ts",
+    "mods:check": "node --import tsx tools/src/mods-check.ts",
+    "test": "pnpm mods:check && node --import tsx --test \"tools/src/*.test.ts\" \"mods/builtin/*/test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint tools/src mods",
+    "port:web:build": "node --import tsx tools/src/port-web.ts build",
+    "port:web:replay": "node --import tsx tools/src/port-web.ts replay",
+    "port:web:serve": "node --import tsx tools/src/port-web.ts serve",
+    "port:web:test": "node --import tsx tools/src/port-web.ts test",
+    "port:ios:build": "node --import tsx tools/src/port-ios.ts build",
+    "port:ios:test": "node --import tsx tools/src/port-ios.ts test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "@types/node": "22.19.1",
+    "eslint": "9.39.4",
+    "playwright": "1.65.2",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.64.0"
+  }
+}

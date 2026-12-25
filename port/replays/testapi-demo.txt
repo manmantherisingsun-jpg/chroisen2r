@@ -1,0 +1,37 @@
+# test API demo (needs --testapi and the save folder of m1-new-game.txt): load SLOT1 as m1-reload.txt
+# does, then warp to the elder's house (map 505) and set quest, gold, item and level state through the test
+# API, with a snapshot and restore round trip. `port-build.ts testapi-check` plays it.
+tick 100
+tap 400 300
+tick 200
+tap 372 112
+tick 60
+tap 372 112
+tick 150
+tap 393 250
+tick 60
+tap 393 250
+tick 150
+tap 296 112
+tick 150
+state
+warp 505 21 19
+wait-until map == 505 && fade <= 0 timeout 600
+# entering 505 starts the elder's story event (menu 7); its dialog box shows about 27 ticks later
+wait-until menu == 7 && dialog > 0 timeout 300
+collision collision-505.txt
+screenshot warp-505.png
+setquest main 5
+setquest 3 accept
+setquest 3 done
+gold 12345
+give 1 2
+level 10
+heal
+snapshot before-ticks
+tick 50
+restore before-ticks
+peek tick map mainQuest gold level
+wait-until quest(3) && done(3) && gold == 12345 && level == 10 && mainQuest == 5 timeout 0
+state
+quit 0

@@ -1,0 +1,54 @@
+name: something's broken
+description: the port or a mod does something wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        thanks for trying it. please don't attach APKs, game art or sound, or saves. a crash ZIP has your saves in it, so paste the text from it instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: what happened?
+      description: and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: how do I make it happen too?
+      placeholder: |
+        1. load a save in the first village
+        2. open the shop
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: where are you playing?
+      options:
+        - PC, 32-bit build
+        - PC, 64-bit build
+        - Android
+        - web
+        - iOS simulator
+    validations:
+      required: true
+  - type: input
+    id: mods
+    attributes:
+      label: which mods were on?
+      description: does it still happen with `--no-mods`?
+  - type: textarea
+    id: log
+    attributes:
+      label: anything the terminal said
+      render: text
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: before you send it
+      options:
+        - label: there are no game files or saves in this report
+          required: true

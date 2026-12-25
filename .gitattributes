@@ -1,0 +1,8 @@
+# keep every file exactly as it is: the checks compare hashes, so line endings can't change.
+* -text
+
+# for GitHub: these are C, and these are generated.
+*.inc linguist-language=C
+decomp/catalog.json linguist-generated
+decomp/config.json linguist-generated
+decomp/status.json linguist-generated

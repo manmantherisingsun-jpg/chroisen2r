@@ -1,0 +1,4 @@
+# These are inputs to --launcher-script.
+!/scripts/
+/scripts/*
+!/scripts/*.txt

@@ -1,0 +1,10 @@
+id = streamlined_death_menu
+symbol = WINE_MOD_DEATH_MENU
+name = Streamlined death menu
+description = Hide Recovery Book revival when you own none.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 5
+script = main.lua

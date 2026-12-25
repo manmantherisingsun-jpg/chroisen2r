@@ -1,0 +1,12 @@
+# another process holds <data>/saves/.c2r-profile.lock (flock), so there is no Play button and
+# Enter must not start a game (the harness also checks that no new log appeared).
+wait 5
+expect-screen play
+expect Another Chroisen2R launcher is using this data folder
+expect Play (locked)
+key Return
+wait 10
+expect-screen play
+expect Another Chroisen2R launcher is using this data folder
+shot 09-locked.bmp
+quit

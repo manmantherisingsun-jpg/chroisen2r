@@ -1,0 +1,195 @@
+# autosave replay: port/replays/m1-new-game.txt up to the end of the Quinos town event, then the
+# quest popup OK, then a shot and a save hash every 4 ticks. Autosave (map trigger) saves after the house ->
+# town map change, once the field is idle (no event, popup or fade).
+# the same start as port/replays/m1-new-game.txt: title -> login -> START GAME -> NEW GAME -> SLOT1 -> Slasher ->
+# opening (12 SKIPs) -> the house (first map) -> Quinos town -> walk -> SAVE. Coordinates are 800x480.
+tick 100
+shot 01-title
+tap 400 300
+# title touched: the stub server answers the login (kind 31)
+tick 100
+shot 02-login-popup
+tap 400 284
+tick 100
+# popup OK, then the title again; the ad-mode request (kind 32) opens the main menu
+tap 400 300
+tick 200
+shot 03-main-menu
+tap 372 112
+tick 100
+tap 393 160
+tick 60
+tap 393 160
+tick 150
+shot 04-slots
+tap 296 112
+tick 200
+shot 05-class
+# attack button confirms Slasher
+tap 730 410
+tick 200
+shot 06-opening
+tick 200
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+shot 07-house-quest
+tick 200
+# "Acquire quest: Quinos Town" OK: the house, first playable map
+tap 400 272
+tick 150
+shot 08-house-field
+# d-pad down: out of the house into Quinos town (town event, 3 SKIPs, quest popup OK)
+hold 113 435 30
+tick 100
+shot 09-town-event
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+shot 10-town-event-end
+hash save0.dat
+tap 400 290
+tick 4
+shot as-00
+hash save0.dat
+tick 4
+shot as-01
+hash save0.dat
+tick 4
+shot as-02
+hash save0.dat
+tick 4
+shot as-03
+hash save0.dat
+tick 4
+shot as-04
+hash save0.dat
+tick 4
+shot as-05
+hash save0.dat
+tick 4
+shot as-06
+hash save0.dat
+tick 4
+shot as-07
+hash save0.dat
+tick 4
+shot as-08
+hash save0.dat
+tick 4
+shot as-09
+hash save0.dat
+tick 4
+shot as-10
+hash save0.dat
+tick 4
+shot as-11
+hash save0.dat
+tick 4
+shot as-12
+hash save0.dat
+tick 4
+shot as-13
+hash save0.dat
+tick 4
+shot as-14
+hash save0.dat
+tick 4
+shot as-15
+hash save0.dat
+tick 4
+shot as-16
+hash save0.dat
+tick 4
+shot as-17
+hash save0.dat
+tick 4
+shot as-18
+hash save0.dat
+tick 4
+shot as-19
+hash save0.dat
+tick 4
+shot as-20
+hash save0.dat
+tick 4
+shot as-21
+hash save0.dat
+tick 4
+shot as-22
+hash save0.dat
+tick 4
+shot as-23
+hash save0.dat
+tick 4
+shot as-24
+hash save0.dat
+tick 4
+shot as-25
+hash save0.dat
+tick 4
+shot as-26
+hash save0.dat
+tick 4
+shot as-27
+hash save0.dat
+tick 4
+shot as-28
+hash save0.dat
+tick 4
+shot as-29
+hash save0.dat
+tick 4
+shot as-30
+hash save0.dat
+tick 4
+shot as-31
+hash save0.dat
+tick 4
+shot as-32
+hash save0.dat
+tick 4
+shot as-33
+hash save0.dat
+tick 4
+shot as-34
+hash save0.dat
+tick 4
+shot as-35
+hash save0.dat
+tick 4
+shot as-36
+hash save0.dat
+tick 4
+shot as-37
+hash save0.dat
+tick 4
+shot as-38
+hash save0.dat
+tick 4
+shot as-39
+hash save0.dat

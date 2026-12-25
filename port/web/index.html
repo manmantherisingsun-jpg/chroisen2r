@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#141e28" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Chroisen2R</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="stylesheet" href="./app.css" />
+  </head>
+  <body>
+    <main id="manager">
+      <h1>Chroisen2R</h1>
+      <p>
+        Choose your own copy of the original Chroisen 2 APK, version 1.0.6. It stays in this browser
+        and is never uploaded. This page has no game files of its own.
+      </p>
+      <div class="actions">
+        <button id="play" type="button" class="primary" disabled>Play</button>
+        <button id="choose" type="button" disabled>Choose APK</button>
+        <button id="remove" type="button" disabled>Remove game files</button>
+      </div>
+      <p id="status" role="status">Loading…</p>
+      <h2>Saves</h2>
+      <p>
+        Saves stay in this browser too. Clearing the site's data deletes them, so export a copy now
+        and then. The ZIP also works in the Android and desktop versions.
+      </p>
+      <div class="actions">
+        <button id="export" type="button" disabled>Export saves</button>
+        <button id="import" type="button" disabled>Import saves</button>
+      </div>
+      <h2>Controls</h2>
+      <p>
+        Touch or mouse: the on-screen buttons. Keyboard: arrow keys to move, A to attack, 1 to 5 for
+        skills, Enter to confirm, Esc to go back. F1 shows every key and F4 opens the saves. On a
+        phone, turn it sideways.
+      </p>
+      <p><a href="./licenses/index.txt">Licences</a></p>
+    </main>
+    <section id="game" aria-label="Game" hidden></section>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

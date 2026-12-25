@@ -1,0 +1,11 @@
+id = big_minimap
+symbol = WINE_MOD_BIG_MINIMAP
+name = Bigger dungeon minimap
+description = Enlarge the dungeon room map preview so it's easier to see where you are.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 11
+setting = percent slider 200 "Size" min=150 max=250 step=50 unit=% binding=minimap legacy=big_minimap_percent symbol=WINE_MOD_BIG_MINIMAP_PERCENT
+native_builtin = mod.c

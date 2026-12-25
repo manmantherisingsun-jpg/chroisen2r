@@ -1,0 +1,13 @@
+id = keyboard_shortcuts
+symbol = WINE_MOD_KEYBOARD
+name = Keyboard shortcuts
+description = Host keys that the original game did not have, such as help, pause and the changelog.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 10
+default_desktop = on
+default_web = on
+setting = rebind action - "Rebind controls" "Change keyboard shortcuts." binding=keyboard legacy=keyboard_rebind symbol=WINE_MOD_REBIND_KEYBOARD
+native_builtin = mod.c

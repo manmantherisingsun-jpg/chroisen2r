@@ -1,0 +1,575 @@
+{
+  "source": "Original quest.dat and squest.dat primary type5 requirements; metadata only, no original text",
+  "mainRows": 173,
+  "sideRows": 195,
+  "requirements": [
+    {
+      "table": "main",
+      "questId": 70,
+      "kind": 33,
+      "itemId": 149,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 87,
+      "kind": 33,
+      "itemId": 150,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 123,
+      "kind": 33,
+      "itemId": 152,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 124,
+      "kind": 33,
+      "itemId": 153,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 125,
+      "kind": 33,
+      "itemId": 154,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 126,
+      "kind": 33,
+      "itemId": 155,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 127,
+      "kind": 33,
+      "itemId": 156,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 136,
+      "kind": 33,
+      "itemId": 85,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 138,
+      "kind": 33,
+      "itemId": 216,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "main",
+      "questId": 140,
+      "kind": 33,
+      "itemId": 82,
+      "required": 20,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 6,
+      "kind": 33,
+      "itemId": 159,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 9,
+      "kind": 33,
+      "itemId": 162,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 10,
+      "kind": 33,
+      "itemId": 160,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 11,
+      "kind": 33,
+      "itemId": 161,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 12,
+      "kind": 33,
+      "itemId": 180,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 13,
+      "kind": 33,
+      "itemId": 181,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 14,
+      "kind": 33,
+      "itemId": 182,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 15,
+      "kind": 33,
+      "itemId": 104,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 16,
+      "kind": 33,
+      "itemId": 104,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 18,
+      "kind": 33,
+      "itemId": 184,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 19,
+      "kind": 33,
+      "itemId": 185,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 20,
+      "kind": 33,
+      "itemId": 186,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 24,
+      "kind": 33,
+      "itemId": 221,
+      "required": 99,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 26,
+      "kind": 33,
+      "itemId": 222,
+      "required": 99,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 51,
+      "kind": 33,
+      "itemId": 150,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 52,
+      "kind": 33,
+      "itemId": 166,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 58,
+      "kind": 33,
+      "itemId": 212,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 61,
+      "kind": 33,
+      "itemId": 195,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 62,
+      "kind": 33,
+      "itemId": 163,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 63,
+      "kind": 33,
+      "itemId": 210,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 64,
+      "kind": 33,
+      "itemId": 211,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 71,
+      "kind": 33,
+      "itemId": 208,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 72,
+      "kind": 33,
+      "itemId": 209,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 73,
+      "kind": 33,
+      "itemId": 178,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 80,
+      "kind": 33,
+      "itemId": 220,
+      "required": 20,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 81,
+      "kind": 33,
+      "itemId": 83,
+      "required": 20,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 86,
+      "kind": 33,
+      "itemId": 206,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 87,
+      "kind": 33,
+      "itemId": 207,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 88,
+      "kind": 33,
+      "itemId": 204,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 89,
+      "kind": 33,
+      "itemId": 205,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 90,
+      "kind": 33,
+      "itemId": 23,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 101,
+      "kind": 33,
+      "itemId": 201,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 102,
+      "kind": 33,
+      "itemId": 202,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 103,
+      "kind": 33,
+      "itemId": 203,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 105,
+      "kind": 33,
+      "itemId": 198,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 106,
+      "kind": 33,
+      "itemId": 199,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 107,
+      "kind": 33,
+      "itemId": 200,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 110,
+      "kind": 33,
+      "itemId": 183,
+      "required": 10,
+      "available": false
+    },
+    {
+      "table": "side",
+      "questId": 112,
+      "kind": 33,
+      "itemId": 173,
+      "required": 20,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 114,
+      "kind": 33,
+      "itemId": 175,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 121,
+      "kind": 33,
+      "itemId": 164,
+      "required": 15,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 122,
+      "kind": 33,
+      "itemId": 165,
+      "required": 15,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 125,
+      "kind": 33,
+      "itemId": 167,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 128,
+      "kind": 33,
+      "itemId": 168,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 129,
+      "kind": 33,
+      "itemId": 214,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 130,
+      "kind": 33,
+      "itemId": 169,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 131,
+      "kind": 33,
+      "itemId": 170,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 132,
+      "kind": 33,
+      "itemId": 176,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 133,
+      "kind": 33,
+      "itemId": 177,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 134,
+      "kind": 33,
+      "itemId": 192,
+      "required": 5,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 135,
+      "kind": 33,
+      "itemId": 193,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 136,
+      "kind": 33,
+      "itemId": 194,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 145,
+      "kind": 33,
+      "itemId": 197,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 158,
+      "kind": 33,
+      "itemId": 196,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 159,
+      "kind": 33,
+      "itemId": 174,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 160,
+      "kind": 33,
+      "itemId": 171,
+      "required": 20,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 164,
+      "kind": 33,
+      "itemId": 139,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 166,
+      "kind": 33,
+      "itemId": 172,
+      "required": 1,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 168,
+      "kind": 33,
+      "itemId": 178,
+      "required": 10,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 171,
+      "kind": 33,
+      "itemId": 217,
+      "required": 30,
+      "available": true
+    },
+    {
+      "table": "side",
+      "questId": 173,
+      "kind": 33,
+      "itemId": 218,
+      "required": 20,
+      "available": true
+    }
+  ]
+}

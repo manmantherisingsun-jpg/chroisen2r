@@ -1,0 +1,10 @@
+id = quick_hotbar
+symbol = WINE_MOD_QUICK_HOTBAR
+name = Quick hotbar
+description = Switch hotbar pages instantly and use the skills right away.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 22
+script = main.lua

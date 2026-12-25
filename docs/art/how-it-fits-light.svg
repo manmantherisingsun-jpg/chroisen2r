@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 496" width="800" height="496" role="img" aria-label="How the pieces fit. decomp holds the game as C. Compiled with the original compiler it gives the same library as the one in your APK. The port runs the same C, reads art, sound and text from your APK, asks mods through hooks, and runs on PC, Android, the web and the iOS simulator.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#8c959f"/></marker></defs>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;text-anchor:middle}.m{font-family:ui-monospace,Menlo,Consolas,monospace}.t{font-size:20px;font-weight:600;fill:#1f2328}.s{font-size:16px;fill:#59636e}</style>
+<rect x="250" y="10" width="330" height="84" rx="8" fill="#f6f8fa" stroke="#257de0" stroke-width="2"/>
+<text x="415" y="48.5" class="t m">decomp/</text>
+<text x="415" y="71.5" class="s">the game as C, 1,432 functions</text>
+<path d="M300 96V138H160V178" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<text x="230" y="129" class="s" style="text-anchor:middle">compile</text>
+<path d="M480 96V178" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<text x="492" y="143" class="s" style="text-anchor:start">compile</text>
+<rect x="10" y="182" width="300" height="106" rx="8" fill="#f6f8fa"/>
+<text x="160" y="221" class="t">the same library</text>
+<text x="160" y="244" class="s">built with the same compiler,</text>
+<text x="160" y="265" class="s">identical to the last byte</text>
+<rect x="360" y="182" width="240" height="106" rx="8" fill="#f6f8fa" stroke="#257de0" stroke-width="2"/>
+<text x="480" y="221" class="t m">port/</text>
+<text x="480" y="244" class="s">window, sound, input,</text>
+<text x="480" y="265" class="s">launcher, menus</text>
+<rect x="670" y="182" width="120" height="106" rx="8" fill="#f6f8fa" stroke="#257de0" stroke-width="2"/>
+<text x="730" y="231.5" class="t m">mods/</text>
+<text x="730" y="254.5" class="s">optional</text>
+<path d="M668 235H605" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<text x="637" y="224" class="s" style="text-anchor:middle">hooks</text>
+<path d="M160 400V293" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<text x="172" y="351" class="s" style="text-anchor:start">compare</text>
+<path d="M340 400V346H420V293" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<text x="332" y="336" class="s" style="text-anchor:end">art, sound</text>
+<path d="M540 290V398" fill="none" stroke="#8c959f" stroke-width="2" marker-end="url(#a)"/>
+<text x="552" y="351" class="s" style="text-anchor:start">play</text>
+<rect x="10" y="402" width="380" height="84" rx="8" fill="#f6f8fa" stroke="#8c959f" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="200" y="440.5" class="t">your own 1.0.6 APK</text>
+<text x="200" y="463.5" class="s">not in this repo</text>
+<rect x="450" y="402" width="340" height="84" rx="8" fill="#f6f8fa"/>
+<text x="620" y="440.5" class="t">PC, Android, web</text>
+<text x="620" y="463.5" class="s">and the iOS simulator</text>
+</svg>

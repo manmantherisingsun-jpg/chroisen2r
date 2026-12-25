@@ -1,0 +1,11 @@
+id = game_speed
+symbol = WINE_MOD_GAME_SPEED
+name = Game speed
+description = Speed up ordinary field gameplay while preserving actor and effect tick ratios.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 20
+setting = percent slider 100 "Speed" min=100 max=200 step=1 unit=%
+native_builtin = mod.c

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1440" viewBox="0 0 400 480">
+<!-- Six rows. Reflections share a horizon along the midline of the crossguard. -->
+<defs>
+  <linearGradient id="steel" x2="0" y2="1">
+    <stop stop-color="#ffead5"/><stop offset=".19" stop-color="#8c7978"/>
+    <stop offset=".42" stop-color="#fff8ed"/><stop offset=".5" stop-color="#c9b7b5"/>
+    <stop offset=".51" stop-color="#42333b"/><stop offset=".83" stop-color="#927773"/><stop offset="1" stop-color="#ebd4bd"/>
+  </linearGradient>
+  <linearGradient id="iron" x2="0" y2="1">
+    <stop stop-color="#392f39"/><stop offset=".13" stop-color="#211c27"/>
+    <stop offset=".48" stop-color="#16141d"/><stop offset=".5" stop-color="#100e16"/>
+    <stop offset=".9" stop-color="#1c1621"/><stop offset="1" stop-color="#3a2b32"/>
+  </linearGradient>
+  <linearGradient id="wine" x2="0" y2="1">
+    <stop stop-color="#ff7c72"/><stop offset=".08" stop-color="#b00b2c"/>
+    <stop offset=".48" stop-color="#81011e"/><stop offset=".52" stop-color="#68011b"/>
+    <stop offset=".88" stop-color="#940319"/><stop offset="1" stop-color="#fa4044"/>
+  </linearGradient>
+  <linearGradient id="ruby" x2=".4" y2="1">
+    <stop stop-color="white"/><stop offset=".2" stop-color="#ff7884"/><stop offset=".4" stop-color="#ee073d"/>
+    <stop offset=".75" stop-color="#65041c"/><stop offset="1" stop-color="#ff274a"/>
+  </linearGradient>
+  <radialGradient id="heat">
+    <stop stop-color="#ffebe6"/><stop offset=".18" stop-color="#ff646c"/><stop offset=".46" stop-color="#ff052a" stop-opacity=".65"/><stop offset="1" stop-color="#eb0028" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ray"><stop stop-color="#fd5368" stop-opacity="0"/><stop offset=".5" stop-color="#fff7d7"/><stop offset="1" stop-color="#fd5368" stop-opacity="0"/></linearGradient>
+  <path id="rim" d="M12 40 40 17 40 10H360V17L388 40 360 63V70H40V63Z"/>
+  <path id="face" d="M19 40 45 18V14H355V18L381 40 355 62V66H45V62Z"/>
+  <g id="end">
+    <path fill="url(#steel)" stroke="#100b10" d="M3 40Q28 32 49 6L70 10 56 13 33 37 62 16 43 40 62 64 33 43 56 67 70 70 49 74Q28 48 3 40Z"/>
+    <path fill="#160c17" d="M15 40 47 18 32 40 47 62Z"/>
+    <path fill="url(#ruby)" d="M19 40 33 33 39 40 33 47Z"/>
+    <path fill="#fff3e2" d="M20 40 33 34 32 39Z"/>
+    <path fill="url(#steel)" d="M47 40 78 22 59 38 102 40 59 42 78 58Z"/>
+    <path fill="#0a070d" d="M51 40 67 30 57 40Z"/>
+  </g>
+  <g id="trim">
+    <path d="M63 18H337M63 62H337" stroke="#fff4d4" opacity=".33"/>
+    <use xlink:href="#end"/><use xlink:href="#end" transform="translate(400) scale(-1 1)"/>
+  </g>
+  <g id="base">
+    <use xlink:href="#rim" fill="url(#steel)" stroke="#0c050d" stroke-width="3" paint-order="stroke"/>
+    <use xlink:href="#face" fill="url(#iron)" stroke="#0f0a0d"/>
+  </g>
+  <g id="shine">
+    <use xlink:href="#rim" fill="none" stroke="#fff7de" stroke-width="2"/>
+    <ellipse cx="200" cy="11" rx="182" ry="11" fill="url(#heat)"/>
+    <ellipse cx="200" cy="69" rx="182" ry="11" fill="url(#heat)"/>
+    <path stroke="url(#ray)" stroke-width="2" d="M7 11H393M7 69H393"/>
+    <circle cx="30" cy="40" r="25" fill="url(#heat)"/><circle cx="370" cy="40" r="25" fill="url(#heat)"/>
+  </g>
+  <g id="wing">
+    <path fill="url(#steel)" stroke="#130810" d="M198 43Q178 42 164 25L155 14Q145 31 66 18Q96 38 150 35L136 41Q170 38 196 54L176 60L199 58Z"/>
+    <path fill="#2b1922" d="M190 45Q166 37 155 19Q137 31 87 24Q122 34 157 29L150 34Q167 32 190 45Z"/>
+    <path fill="url(#steel)" d="M175 52Q145 40 92 47Q148 33 175 52Z"/>
+    <path fill="#9e4553" d="M154 50 119 61 142 49Z"/>
+    <path stroke="url(#ray)" d="M9 38H148"/>
+  </g>
+</defs>
+<use xlink:href="#base"/><use xlink:href="#trim"/>
+<g transform="translate(0 80)">
+  <use xlink:href="#base"/><use xlink:href="#face" fill="url(#wine)"/><use xlink:href="#trim"/>
+  <path stroke="url(#ray)" stroke-width="2" d="M14 13H386M14 67H386"/>
+</g>
+<use xlink:href="#shine" y="160"/>
+<!-- A pair of swept quillons, with the sword's stone set in the middle. -->
+<g transform="translate(0 240)">
+  <ellipse cx="200" cy="38" rx="155" ry="40" fill="url(#heat)" opacity=".6"/>
+  <use xlink:href="#wing"/><use xlink:href="#wing" transform="translate(400) scale(-1 1)"/>
+  <path fill="url(#steel)" stroke="#110510" d="M200 2 211 29 232 38 210 49 200 76 190 49 168 38 189 29Z"/>
+  <path fill="#130b12" d="M200 9V67L194 47 182 38 194 30Z"/>
+  <circle cx="200" cy="38" r="15" fill="#120a12" stroke="url(#steel)" stroke-width="3"/>
+  <circle cx="200" cy="38" r="11" fill="url(#ruby)"/>
+  <path fill="#ff3b5b" d="M192 40 200 31 206 42 200 48Z"/>
+  <circle cx="196" cy="33" r="3" fill="white"/>
+</g>
+<g transform="translate(0 320)">
+  <path d="M24 24H376M98 30H302" stroke="url(#ray)"/>
+  <path fill="url(#steel)" d="M122 18 186 23 200 13 214 23 278 18 214 29 200 53 186 29Z"/>
+  <path fill="#2a0e18" d="M200 16 211 26 200 48 189 26Z"/>
+  <path fill="url(#ruby)" d="M200 19 207 26 200 40 193 26Z"/>
+</g>
+<!-- Nine-slice frame tile (80 x 80). -->
+<g transform="translate(0 400)">
+  <path fill="url(#steel)" stroke="#08070c" d="M0 15 15 0H65L80 15V65L65 80H15L0 65Z"/>
+  <path fill="#130f17" d="M3 16 16 3H64L77 16V64L64 77H16L3 64Z"/>
+  <path stroke="#7e5a5c" fill="none" d="M7 19 19 7H61L73 19V61L61 73H19L7 61Z"/>
+  <g id="clasp">
+    <path fill="url(#steel)" d="M1 1 33 1 19 6 6 19 1 33Z"/>
+    <path fill="#170813" d="M3 3H17L3 17Z"/>
+    <path fill="url(#ruby)" d="M5 5H13L5 13Z"/>
+  </g>
+  <use xlink:href="#clasp" transform="translate(80) rotate(90)"/>
+  <use xlink:href="#clasp" transform="translate(80 80) rotate(180)"/>
+  <use xlink:href="#clasp" transform="translate(0 80) rotate(270)"/>
+</g>
+<!-- Panel controls. Nine-slice iron lip and inset fill, then the slider stone. -->
+<g transform="translate(100 400)">
+  <path d="M0 12 12 0H68L80 12V68L68 80H12L0 68Z" fill="url(#steel)"/>
+  <path d="M2 13 13 2H67L78 13V67L67 78H13L2 67Z" fill="url(#iron)"/>
+  <path d="M6 15 15 6H65L74 15V65L65 74H15L6 65Z" stroke="#fff" fill="none" opacity=".14"/>
+</g>
+<path transform="translate(200 400)" d="M0 12 12 0H68L80 12V68L68 80H12L0 68Z" fill="white"/>
+<g transform="translate(300 400)">
+  <path fill="url(#steel)" d="M40 0 80 40 40 80 0 40Z"/>
+  <path fill="#100814" d="M40 9 71 40 40 71 9 40Z"/>
+  <path fill="url(#ruby)" d="M40 14 66 40 40 66 14 40Z"/>
+  <path fill="white" d="M40 16 35 35 16 40Z"/>
+</g>
+</svg>

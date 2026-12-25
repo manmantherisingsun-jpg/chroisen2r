@@ -1,0 +1,13 @@
+# Downloads, builds and your own game files never belong in the repo.
+node_modules/
+out/
+/dist/
+/lib/
+/vendor/
+/inputs/
+/saves/
+*.so
+*.apk
+*.jks
+*.keystore
+*.dat

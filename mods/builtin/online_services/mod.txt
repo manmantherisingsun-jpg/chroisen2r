@@ -1,0 +1,10 @@
+id = online_services
+name = Online services
+description = Placeholder for online saves. Does nothing in this build.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 24
+native_builtin = mod.c
+network = required

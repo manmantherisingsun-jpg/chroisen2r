@@ -1,0 +1,19 @@
+<resources>
+    <string name="save_manager">Save manager</string>
+    <string name="export_saves">Export saves</string>
+    <string name="export_crash_report">Export crash report</string>
+    <string name="import_saves">Import saves</string>
+    <string name="save_manager_busy">Save manager is open. Finish or cancel it before opening the game or another save manager.</string>
+    <string name="saves_close_title">Close the game first?</string>
+    <string name="saves_close_message">Save your progress in the game before continuing. Closing the game loses unsaved progress. The save manager will wait for the game to stop.</string>
+    <string name="saves_close_game">Close game</string>
+    <string name="saves_wait">Please wait…</string>
+    <string name="saves_choose_document">Choose a save ZIP or a destination…</string>
+    <string name="saves_confirm_title">Replace current saves?</string>
+    <string name="saves_no_slots">None (settings and other save files only)</string>
+    <string name="saves_confirm_message">Slots in this backup: %1$s\nFiles: %2$d\nApp version: %3$s\nCreated: %4$s\n\nThis replaces all current save files, including settings, shared inventory, wallets and pending rewards. Slots missing from the backup will be removed. A local backup of current saves will be kept before anything is replaced.</string>
+    <string name="saves_exported">Save ZIP exported. Keep it outside the app before uninstalling or moving to another phone.</string>
+    <string name="saves_imported">Saves imported. Open the game to load them. Previous saves are kept in saves/%1$s/. Export a separate ZIP before uninstalling; this local backup is deleted with the app.</string>
+    <string name="saves_interrupted">The previous import was interrupted. Current saves were recovered. Choose Import saves again to retry.</string>
+    <string name="saves_failed">Save operation failed: %1$s</string>
+</resources>

@@ -1,0 +1,33 @@
+name: about the decomp code
+description: a better name, a wrong type, a comment that lies, or a byte check that fails
+body:
+  - type: input
+    id: function
+    attributes:
+      label: which function or file?
+      placeholder: UseMana, decomp/module-27/use-mana.c
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: what's wrong, or what would be better?
+      description: if you worked out what something means, tell us how you know.
+    validations:
+      required: true
+  - type: dropdown
+    id: check
+    attributes:
+      label: does `pnpm decomp:verify` still say PASS with your change?
+      options:
+        - I haven't changed anything, it's just an idea
+        - yes, PASS
+        - no, and I need help
+        - it fails without any change
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: the last lines it printed
+      render: text

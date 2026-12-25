@@ -1,0 +1,17 @@
+id = autosave
+symbol = WINE_MOD_AUTOSAVE
+name = Autosave
+description = Save automatically at important moments.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 12
+setting = interval choice 0 "Timer interval" "Used by Save on a timer." "5 minutes|10 minutes|15 minutes" binding=autosave_interval legacy=autosave_interval symbol=WINE_MOD_AUTOSAVE_INTERVAL
+setting = map toggle on "Save on map change" "Save when you enter a new map." legacy=autosave_map symbol=WINE_MOD_AUTOSAVE_MAP
+setting = levelup toggle on "Save on level up" "Save when your character gains a level." legacy=autosave_levelup symbol=WINE_MOD_AUTOSAVE_LEVELUP
+setting = quest toggle on "Save on quest complete" "Save when a quest is completed." legacy=autosave_quest symbol=WINE_MOD_AUTOSAVE_QUEST
+setting = dungeon toggle on "Save after dungeon" "Save when you leave a dungeon." legacy=autosave_dungeon symbol=WINE_MOD_AUTOSAVE_DUNGEON
+setting = timer toggle off "Save on a timer" "Save every few minutes. The interval is set in the Autosave settings." legacy=autosave_timer symbol=WINE_MOD_AUTOSAVE_TIMER
+setting = notify toggle on "Show autosave message" "Show a short Autosaved message after each autosave." legacy=autosave_notify symbol=WINE_MOD_AUTOSAVE_NOTIFY
+native_builtin = mod.c

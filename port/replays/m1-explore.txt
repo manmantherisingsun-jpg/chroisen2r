@@ -1,0 +1,52 @@
+# a look around (run after m1-new-game.txt on its save folder; `pnpm port:replay` does not play it):
+# LOAD GAME -> SLOT1 -> talk to the NPC beside the save spot (dialogue, NPC menu, "No quest to fulfil")
+# -> main menu tabs CHAR/BAG/EQUIP/SKILL/QUEST/SYSTEM -> world-map overlay -> quest-gated exit -> attack combo.
+tick 100
+tap 400 300
+tick 200
+tap 372 112
+tick 60
+tap 372 112
+tick 150
+tap 393 250
+tick 60
+tap 393 250
+tick 150
+tap 296 112
+tick 150
+tick 20
+tap 730 410
+tick 60
+shot 30-npc-dialogue
+tick 100
+tap 765 20
+tick 100
+shot 31-npc-menu
+tap 296 280
+tick 100
+shot 32-no-quest
+tap 400 250
+tick 60
+tap 508 280
+tick 100
+tap 36 62
+tick 100
+shot 33-menu-char
+tap 280 36
+tick 60
+shot 34-menu-bag
+tap 360 36
+tick 60
+shot 35-menu-equip
+tap 440 36
+tick 60
+shot 36-menu-skill
+tap 520 36
+tick 60
+shot 37-menu-quest
+tap 600 36
+tick 60
+shot 38-menu-system
+back
+tick 60
+shot 39-after-back

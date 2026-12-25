@@ -1,0 +1,10 @@
+id = map_notice
+name = Map notice
+description = Counts the maps you enter and tells you.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 41
+setting = every slider 1 "Tell me every" min=1 max=10 step=1
+native_builtin = mod.c

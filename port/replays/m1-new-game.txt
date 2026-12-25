@@ -1,0 +1,83 @@
+# new game, the first half of `pnpm port:replay`: title -> login -> START GAME -> NEW GAME -> SLOT1 -> Slasher ->
+# opening (12 SKIPs) -> the house (first map) -> Quinos town -> walk -> SAVE. Coordinates are 800x480.
+tick 100
+shot 01-title
+tap 400 300
+# title touched: the stub server answers the login (kind 31)
+tick 100
+shot 02-login-popup
+tap 400 284
+tick 100
+# popup OK, then the title again; the ad-mode request (kind 32) opens the main menu
+tap 400 300
+tick 200
+shot 03-main-menu
+tap 372 112
+tick 100
+tap 393 160
+tick 60
+tap 393 160
+tick 150
+shot 04-slots
+tap 296 112
+tick 200
+shot 05-class
+# attack button confirms Slasher
+tap 730 410
+tick 200
+shot 06-opening
+tick 200
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+shot 07-house-quest
+tick 200
+# "Acquire quest: Quinos Town" OK: the house, first playable map
+tap 400 272
+tick 150
+shot 08-house-field
+# d-pad down: out of the house into Quinos town (town event, 3 SKIPs, quest popup OK)
+hold 113 435 30
+tick 100
+shot 09-town-event
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+tap 765 20
+tick 100
+shot 10-town-event-end
+tap 400 290
+tick 150
+shot 11-town-field
+hold 56 375 25
+tick 30
+shot 12-town-walked
+# SAVE button on the field HUD
+hash save0.dat
+tap 680 34
+tick 8
+shot 13-saved
+hash save0.dat
+tick 100

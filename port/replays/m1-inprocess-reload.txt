@@ -1,0 +1,79 @@
+# reload without a new process (run after m1-new-game.txt on its save folder): LOAD GAME -> SLOT1 -> NPC -> main menu
+# tabs -> SYSTEM Save ("Saved") -> Main Menu -> "Exit game and return to the title menu?" Yes -> title ->
+# START GAME -> LOAD GAME -> SLOT1 in the same process -> back in Quinos at the saved spot.
+tick 100
+tap 400 300
+tick 200
+tap 372 112
+tick 60
+tap 372 112
+tick 150
+tap 393 250
+tick 60
+tap 393 250
+tick 150
+tap 296 112
+tick 150
+tick 20
+tap 730 410
+tick 60
+shot 30-npc-dialogue
+tick 100
+tap 765 20
+tick 100
+shot 31-npc-menu
+tap 296 280
+tick 100
+shot 32-no-quest
+tap 400 250
+tick 60
+tap 508 280
+tick 100
+tap 36 62
+tick 100
+shot 33-menu-char
+tap 280 36
+tick 60
+shot 34-menu-bag
+tap 360 36
+tick 60
+shot 35-menu-equip
+tap 440 36
+tick 60
+shot 36-menu-skill
+tap 520 36
+tick 60
+shot 37-menu-quest
+tap 600 36
+tick 60
+shot 38-menu-system
+hash save0.dat
+tap 296 316
+tick 30
+shot 40-system-saved
+hash save0.dat
+tick 60
+tick 30
+tap 400 264
+tick 40
+tap 296 370
+tick 100
+shot 40b-exit-prompt
+tap 300 262
+tick 40
+shot 41-exit-confirmed
+tap 300 262
+tick 200
+shot 42-title-again
+tap 372 112
+tick 60
+tap 372 112
+tick 150
+tap 393 250
+tick 60
+tap 393 250
+tick 150
+shot 43-load-slots
+tap 296 112
+tick 150
+shot 44-reloaded-in-process

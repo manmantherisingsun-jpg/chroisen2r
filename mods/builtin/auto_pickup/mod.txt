@@ -1,0 +1,11 @@
+id = auto_pickup
+symbol = WINE_MOD_PICKUP
+name = Auto pickup
+description = Collect nearby drops with the original pickup rules.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 1
+script = main.lua
+setting = range choice 0 "Pickup range" "How far around you drops are collected." "Normal|Wide|Very wide" binding=pickup_range legacy=auto_pickup_range symbol=WINE_MOD_PICKUP_RANGE

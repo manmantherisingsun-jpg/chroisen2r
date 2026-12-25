@@ -1,0 +1,10 @@
+id = per_save_storage
+symbol = WINE_MOD_STORAGE
+name = Per-save public storage
+description = Keep a separate public storage for each save slot.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 2
+script = main.lua

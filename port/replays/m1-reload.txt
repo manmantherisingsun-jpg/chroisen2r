@@ -1,0 +1,24 @@
+# reload, the second half of `pnpm port:replay` (a fresh process on the same save folder): title -> START GAME ->
+# LOAD GAME -> SLOT1 -> back in Quinos town at the saved spot -> SAVE again.
+tick 100
+tap 400 300
+tick 200
+shot 20-reload-menu
+tap 372 112
+tick 60
+tap 372 112
+tick 150
+shot 21-reload-new-load
+tap 393 250
+tick 60
+tap 393 250
+tick 150
+shot 22-reload-slots
+hash save0.dat
+tap 296 112
+tick 150
+shot 23-reloaded-field
+tap 680 34
+tick 8
+shot 24-resaved
+hash save0.dat

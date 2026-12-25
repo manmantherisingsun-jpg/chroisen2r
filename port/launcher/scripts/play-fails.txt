@@ -1,0 +1,14 @@
+# a game run that exits non-zero (run with C2R_LAUNCHER_PLAY_ARGS=--no-such-flag on a data folder
+# that already holds an import and a save file), started with Enter, backs up the saves and lands on Logs with
+# the log tail.
+wait 5
+expect-screen play
+key Return
+wait-game
+wait 3
+expect-screen logs
+expect The game stopped with exit code 2.
+expect unknown argument --no-such-flag
+expect save file(s) to backups/
+shot 08-play-fails.bmp
+quit

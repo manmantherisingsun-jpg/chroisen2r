@@ -1,0 +1,10 @@
+id = free_chro_shop
+symbol = WINE_MOD_FREE_SHOP
+name = Free Chro shop
+description = Cheat: all Chro shop items are free.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 3
+script = main.lua

@@ -1,0 +1,52 @@
+# first run (start with --launcher-script on an empty --data folder; the APK path is relative to
+# the working directory, the repo root). First run -> drop the APK -> import -> Play screen -> Settings -> Play
+# (Settings: 3x, rebind attack, deep verify, re-import, which returns to Play)
+# (the game gets $C2R_LAUNCHER_PLAY_ARGS, e.g. --ticks 300 --sdl-no-input --sdl-shot FILE) -> Logs.
+wait 5
+expect-screen welcome
+expect Welcome to Chroisen2R
+shot 01-welcome.bmp
+drop inputs/original/chroisen2-1.0.6.apk
+wait 2
+shot 02-importing.bmp
+wait-job
+wait 3
+expect-screen play
+expect Quick check passed: 3636 files
+shot 03-play.bmp
+click Settings
+wait 3
+expect-screen settings
+click 3x
+wait 2
+click Rebind attack
+wait 2
+expect press a key...
+key X
+wait 3
+expect X
+shot 04-settings.bmp
+click Verify game files
+wait 2
+wait-job
+wait 3
+expect Deep check passed: 3636 files
+choose inputs/original/chroisen2-1.0.6.apk
+wait 2
+wait-job
+wait 3
+expect-screen play
+expect Imported Chroisen2 1.0.6: 3636 files
+click Play
+wait 5
+expect Game running...
+shot 05-running.bmp
+wait-game
+wait 3
+expect The game exited normally.
+shot 06-after-play.bmp
+click Logs
+wait 3
+expect-screen logs
+shot 07-logs.bmp
+quit

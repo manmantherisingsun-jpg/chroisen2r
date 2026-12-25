@@ -1,0 +1,44 @@
+// the exact-source port as an Android app. Prepared into out/port-android/project by
+// tools/src/port-android.ts, which compiles the matched objects first and writes generated/sources.cmake.
+plugins { id 'com.android.application' }
+
+def abis = providers.gradleProperty('c2r.abis').getOrElse('arm64-v8a').split(',')
+// c2r.applicationId picks the package: io.github.chroisen2r updates an installed 0.1.x release in place.
+def appId = providers.gradleProperty('c2r.applicationId').getOrElse('io.github.chroisen2r.exact')
+
+android {
+    namespace 'io.github.chroisen2r.exact'
+    compileSdk 35
+    ndkVersion '27.2.12479018'
+
+    defaultConfig {
+        applicationId appId
+        minSdk 29
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0-exact'
+        ndk { abiFilters(*abis) }
+        externalNativeBuild {
+            cmake { arguments '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON' }
+        }
+    }
+    externalNativeBuild {
+        cmake { path 'CMakeLists.txt'; version '3.22.1' }
+    }
+    sourceSets.main {
+        java.srcDirs += "${rootDir}/generated/sdl-java"
+        java.srcDirs += "${rootDir}/generated/save-java"
+        res.srcDirs += "${rootDir}/generated/res"
+        assets.srcDirs += "${rootDir}/generated/mod-assets"
+    }
+    androidResources { noCompress 'apk' }
+    signingConfigs {
+        debug {
+            storeFile file("${rootDir}/exact-signing.jks")
+            storePassword 'android'
+            keyAlias 'exactdebug'
+            keyPassword 'android'
+        }
+    }
+    packagingOptions { jniLibs { useLegacyPackaging true } }
+}

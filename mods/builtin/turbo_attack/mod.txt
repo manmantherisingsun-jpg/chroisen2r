@@ -1,0 +1,14 @@
+id = turbo_attack
+symbol = WINE_MOD_TURBO
+name = Turbo attack
+description = Hold attack to repeat it automatically.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 13
+setting = rate choice 1 "Attack rate" "How fast a held attack repeats." "Slow|Normal|Fast" binding=turbo_rate legacy=turbo_attack_rate symbol=WINE_MOD_TURBO_RATE
+setting = touch toggle on "Turbo on touch" "Repeat the on-screen attack button while it is held." legacy=turbo_touch symbol=WINE_MOD_TURBO_TOUCH
+setting = keyboard toggle on "Turbo on keyboard" "Repeat the A key while it is held." legacy=turbo_keyboard symbol=WINE_MOD_TURBO_KEYBOARD
+setting = controller toggle on "Turbo on controller" "Repeat the controller attack button while it is held." legacy=turbo_controller symbol=WINE_MOD_TURBO_CONTROLLER
+native_builtin = mod.c

@@ -1,0 +1,25 @@
+name: mod idea
+description: something you'd like a mod to do, or a hook you're missing
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: what should it do?
+      description: say it from the player's side. what changes on screen?
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: who's going to make it?
+      options:
+        - I'd like to try, and I might need help
+        - I'm hoping somebody picks it up
+    validations:
+      required: true
+  - type: textarea
+    id: hook
+    attributes:
+      label: is a hook missing?
+      description: docs/modding.md lists the events and filters mods have today.

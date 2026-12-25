@@ -1,0 +1,10 @@
+id = chro_purchase_limits
+symbol = WINE_MOD_LIMITS
+name = Per-save purchase limits
+description = Cap selected Chro shop items for each save.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 8
+script = main.lua

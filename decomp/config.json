@@ -1,0 +1,5557 @@
+{
+  "schema": 1,
+  "compiler": {
+    "id": "r10",
+    "seed": "vendor/android-ndk-r10/toolchains/arm-linux-androideabi-4.8/prebuilt/linux-x86_64",
+    "directory": "out/decomp/toolchain",
+    "version": "arm-linux-androideabi-gcc (GCC) 4.8",
+    "target": "arm-linux-androideabi",
+    "tools": [
+      {
+        "path": "bin/arm-linux-androideabi-gcc",
+        "sha256": "398915f920180dd3ca223310d8f6746140125e00564aae8c250916eb20bef8d7"
+      },
+      {
+        "path": "libexec/gcc/arm-linux-androideabi/4.8/cc1",
+        "sha256": "86a71f31e14048b1d5176ab82ae67a2a3507c641f15f092da778d783348ba1f1"
+      },
+      {
+        "path": "bin/arm-linux-androideabi-as",
+        "sha256": "9d10dee0e7a6bdd89c1f57c0683fdb12f2ec482c137cd838f4c520cd059bfa98"
+      }
+    ]
+  },
+  "profile": {
+    "id": "Os-soft-strict",
+    "args": [
+      "-mthumb",
+      "-march=armv5te",
+      "-mtune=xscale",
+      "-fpic",
+      "-ffunction-sections",
+      "-funwind-tables",
+      "-fstack-protector",
+      "-Os",
+      "-msoft-float",
+      "-fno-strict-aliasing"
+    ]
+  },
+  "units": [
+    {
+      "source": "decomp/module-01/sqr.c",
+      "functions": [
+        "SQR",
+        "GetTag",
+        "SetTag",
+        "getFunctionCount",
+        "SetSound",
+        "TouchQuestPrizeAllItem",
+        "GetCellPrice",
+        "getMovePos",
+        "GetIdelSaveData",
+        "getFunction",
+        "IsCorrectFilePointer",
+        "SetTagUint",
+        "GetTagUint",
+        "TwoSquare",
+        "getDungeonNetDBIndex",
+        "getimageIndex",
+        "getPartIndex",
+        "TouchQuestPrizeStatPotint",
+        "TouchQuestPrizeSkillPotint",
+        "TouchREBIRTH",
+        "TouchDungeonRecord",
+        "TouchDungeonDescript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-25/wine-sin.c",
+      "functions": [
+        "WINE_SIN",
+        "WINE_COS",
+        "WINE_TAN",
+        "WINE_ATAN",
+        "WINE_ATAN_approximate",
+        "WINE_DIV_I_",
+        "WINE_POWER",
+        "WINE_ROOT",
+        "WINE_ROOT_I",
+        "WINE_SQR",
+        "WINE_DrawLine",
+        "WINE_DrawHorLine",
+        "WINE_DrawRect",
+        "WINE_DrawRectFix",
+        "WINE_DrawRectRaised",
+        "WINE_DrawRectDowned",
+        "WINE_FillRect",
+        "WINE_FillRectRaised",
+        "WINE_FillRectDowned",
+        "WINE_DrawBlurRect",
+        "WINE_FillRectWaterUI",
+        "WINE_DrawRound",
+        "WINE_FillRound"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/getspot-x.c",
+      "functions": [
+        "getspotX",
+        "getspotY",
+        "getPartAlpha",
+        "getPartColor",
+        "getPartEffect",
+        "getPartOp",
+        "getPartRotate",
+        "getPartScale",
+        "getPartsIndex"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/get-max-save-data-slot.c",
+      "functions": [
+        "GetMaxSaveDataSlot",
+        "IsSealedSaveDataSlot",
+        "GetPopup",
+        "pauseClet",
+        "resumeClet",
+        "destroyClet",
+        "GetStateFrame",
+        "SetMenuStateVal2",
+        "GetMenuStateVal",
+        "GetMenuStateVal2",
+        "GetMenuStateDepth",
+        "SetNextState",
+        "SetInverseState",
+        "StateFrameGo"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/wine-div-i.c",
+      "functions": [
+        "WINE_DIV_I",
+        "WINE_MOD",
+        "getChiper"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/setp-selected-item.c",
+      "functions": [
+        "SetpSelectedItem",
+        "GetStrenthenStonCount",
+        "GetProtectBookCount",
+        "GetArenaGold",
+        "IsCountableItem",
+        "getItemEquipKind2",
+        "GetStrenthenGold",
+        "GetItCount",
+        "SetItCount",
+        "SetTitleName",
+        "SetShortCut"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-23/draw-attattack-range.c",
+      "functions": [
+        "DrawAttattackRange",
+        "getUsedMemory",
+        "FileDebug",
+        "GetFileDebug",
+        "SetValENCODE",
+        "GetValDECODE",
+        "SetCharValENCODE",
+        "GetCharValDECODE",
+        "InitDES",
+        "SetValDES",
+        "GetvalDES",
+        "getIntValue",
+        "IscorrectID",
+        "IscorrectGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-17/init-particle.c",
+      "functions": [
+        "InitParticle",
+        "CreateParticle",
+        "CreateParticle2",
+        "CreateParticleEx",
+        "OperateParticle",
+        "DrawCritical",
+        "DrawMotionBlur",
+        "getSkillVal",
+        "getSkillValInTaable",
+        "getSkillValIndex",
+        "SetLastRunSkill",
+        "SetAniDigit",
+        "DrawParticle",
+        "DrawAniDigit",
+        "InitDerivative",
+        "GetDerivativeCount",
+        "GetDerivativeNumber",
+        "SetDerivative",
+        "SetDerivativeVector",
+        "LoadDerivative",
+        "OperateDerivative",
+        "DrawDerivative"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/un-load-entity.c",
+      "functions": [
+        "UnLoadEntity",
+        "LoadEntityKindData",
+        "CleanEntityData",
+        "FreeEntity",
+        "hasPartsIndex",
+        "GetSelectedPartsIndex",
+        "getAttackRect",
+        "OperateAttackKindEtc",
+        "PullEntity",
+        "ChangeCostume",
+        "GetNextControlStack",
+        "InitEntity",
+        "InitEntitys",
+        "SetEnemyStat",
+        "DrawEntityName",
+        "SetXionStatFirst",
+        "setXionFirst",
+        "CompareXionStatCompare",
+        "getEntityCount",
+        "getEnemyAttackKind",
+        "EnemyDirectDecide",
+        "IsVisible",
+        "getTraceRoute",
+        "DecideCrossDirect",
+        "GetCrossDirect",
+        "DecideDirect",
+        "getEnemyName",
+        "SetAIStateKey",
+        "SetEntityMotionFrame",
+        "GetAIState",
+        "DrawEntityInfoScaled",
+        "GetEntityDMG",
+        "ImpactEntityVector",
+        "HasControl",
+        "getArriveEntityCount",
+        "EnemyTrace",
+        "GetAISubStateFrame",
+        "SetMotionState",
+        "SetAttackEnemyToEnemy",
+        "GetMotionState",
+        "DrawEntity",
+        "DrawEneitys",
+        "GetMotionsIndex",
+        "IsHeatableEntity",
+        "RegenEnemy",
+        "GetAttackAbleEntityInScreen",
+        "SetAttackEnemy",
+        "GetEntityDirectKind"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/set-quest-prize-item.c",
+      "functions": [
+        "SetQuestPrizeItem",
+        "DrawQuestPrizeItem",
+        "KeyQuestPrizeItem",
+        "TouchQuestPrizeItem",
+        "DrawDungeonClear",
+        "GetHasDirect",
+        "getDPtr",
+        "FreeChroShop",
+        "GetChroItemTabCount",
+        "FreeTitleNameVal",
+        "TouchTitleNameDetail",
+        "getBPServerGameID",
+        "CheckNetID",
+        "CheckDungeonTime",
+        "png_do_read_transformations",
+        "SetQuestCheck_Location",
+        "SaveDataCheck",
+        "DrawGuide",
+        "SetBalance"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-chro-item-get.c",
+      "functions": [
+        "TouchChroItemGet",
+        "KeyTitleNameDetail",
+        "TouchNetNotice",
+        "TouchQuest",
+        "TouchHarbor",
+        "TouchArenaMenu",
+        "TouchMainQuestPop",
+        "TouchSubQuestPop",
+        "TouchSubQuestCoplete"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/get-dungeon-room-clear.c",
+      "functions": [
+        "GetDungeonRoomClear",
+        "GetDungeonRoomEnemyCount",
+        "GetDungeonRoomKInd",
+        "GetDungeonRoomLink",
+        "GetDungeonMapNum",
+        "SetDungeonRoomClear",
+        "SetDungeonRoomEnemyCount",
+        "SetDungeonRoomKind",
+        "SetDungeonRoomLink"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/select-beffer.c",
+      "functions": [
+        "SelectBeffer",
+        "GetTempSavedItemCount",
+        "InitWINE_RAND",
+        "SetDungeonTetleportTag",
+        "GetDungeonTetleportTag",
+        "GetEventDialogWidth",
+        "GetEventDialogPosY",
+        "GetSendMaxGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/distance-check.c",
+      "functions": [
+        "DistanceCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/get-npc-menu-count.c",
+      "functions": [
+        "getNPCMenuCount",
+        "getSelectedNpcMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/get-escape.c",
+      "functions": [
+        "getEscape",
+        "getHitRate",
+        "getCriticalRate",
+        "getMaxHitPoint",
+        "getMaxManaPoint",
+        "GetLevelExp",
+        "getSkillIndex",
+        "GetSkillLevel"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/get-screen-size-x.c",
+      "functions": [
+        "GetScreenSizeX"
+      ],
+      "args": [
+        "-DMATCH_SCREEN=0"
+      ]
+    },
+    {
+      "source": "decomp/module-08/get-screen-size-x.c",
+      "functions": [
+        "GetScreenSizeY"
+      ],
+      "args": [
+        "-DMATCH_SCREEN=1"
+      ]
+    },
+    {
+      "source": "decomp/module-08/get-screen-size-x.c",
+      "functions": [
+        "GetHScreenSizeX"
+      ],
+      "args": [
+        "-DMATCH_SCREEN=2"
+      ]
+    },
+    {
+      "source": "decomp/module-08/get-screen-size-x.c",
+      "functions": [
+        "GetHScreenSizeY"
+      ],
+      "args": [
+        "-DMATCH_SCREEN=3"
+      ]
+    },
+    {
+      "source": "decomp/module-19/is-new-sub-quest-popup-call.c",
+      "functions": [
+        "IsNewSubQuestPopupCall",
+        "SetNewSubQuestPopupCall",
+        "IsCompleteSubQuest",
+        "SetCompleteSubQuest",
+        "UnSetCompleteSubQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/png-destroy-struct.c",
+      "functions": [
+        "png_destroy_struct",
+        "png_set_error_fn",
+        "png_read_data",
+        "png_malloc",
+        "png_free",
+        "zcalloc",
+        "zcfree",
+        "png_get_uint_32",
+        "CheckQuest",
+        "inflateInit_",
+        "png_reset_crc",
+        "IsCompletePrecedeQuest",
+        "KeyNewSubQuestPopup",
+        "TouchNewSubQuestPopup",
+        "TouchBossAlert",
+        "OperateAttackecEffect",
+        "TouchExtreamSkillSelect2",
+        "TouchEnemyTownTelePort",
+        "TouchDungeonTelePort",
+        "TouchHairStyle"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-get-uint-31.c",
+      "functions": [
+        "png_get_uint_31",
+        "png_zfree",
+        "KeySubQuestPop",
+        "png_crc_read"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-teleport.c",
+      "functions": [
+        "TouchTeleport",
+        "IsEquipedItem",
+        "TouchXionDead"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/use-mana.c",
+      "functions": [
+        "UseMana"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/paint-clet.c",
+      "functions": [
+        "paintClet",
+        "TouchFusion2",
+        "TouchSMSRequestion",
+        "TouchExtreamModeCall1",
+        "TouchDungeonInPopup",
+        "vibration",
+        "TouchAlzzaPopup",
+        "KeyQuestPrizeStatPotint",
+        "KeyQuestPrizeSkillPotint",
+        "GetGold",
+        "TouchQuestPrizeSelectItem",
+        "TouchExtreamModeCall2",
+        "TouchDungeonInfo",
+        "setAlpha",
+        "FillRectShiftAll",
+        "mediaCB",
+        "WINE_SetTimer",
+        "getSealedSlotCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/alloc.c",
+      "functions": [
+        "Alloc",
+        "closeSocket",
+        "DrawEmoEvent",
+        "EndNpcMenu",
+        "FileClose",
+        "FreeImageChroShop",
+        "FreeInfo",
+        "FreeMap",
+        "FreePackedImage",
+        "FreeShortCutIcon",
+        "FreeTitleNameStr",
+        "GetMagicGiveGold",
+        "getOBJ",
+        "getOffScreen",
+        "GetTitlenameIndex",
+        "IsBuffRun",
+        "IsExistItem",
+        "KeyChroItemGet",
+        "MakePacketSmart",
+        "MakePatal",
+        "NetCoreItemCheck",
+        "NetRequestDelay",
+        "png_get_PLTE_count",
+        "png_get_PLTE_pos",
+        "TouchChroItemBuy",
+        "TouchMainMenuQuest",
+        "TouchMoveDungeon",
+        "TouchShortCut",
+        "TouchUpgradeItem2",
+        "TouchUseBag",
+        "UnLoadShortCutImages"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/png-read-int.c",
+      "functions": [
+        "png_read_int"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/free.c",
+      "functions": [
+        "Free"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/image-free.c",
+      "functions": [
+        "ImageFree"
+      ],
+      "args": [
+        "-fno-strict-aliasing"
+      ]
+    },
+    {
+      "source": "decomp/module-11/get-magic-give-count.c",
+      "functions": [
+        "GetMagicGiveCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/att-sound-play.c",
+      "functions": [
+        "AttSoundPlay",
+        "GetRelRectInDirect",
+        "getNPCIndex",
+        "CanSave",
+        "UnSetDungeon",
+        "SoundStop",
+        "getEnemyKindNum",
+        "GetDirecVal",
+        "InitEntityDatas",
+        "FreeLogo",
+        "FreeEmoticon",
+        "FreeOptionImage",
+        "FreeWorldMapImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/add-option-val.c",
+      "functions": [
+        "AddOptionVal",
+        "FreeHairStyle",
+        "png_set_read_fn",
+        "png_create_info_struct",
+        "png_zalloc",
+        "HasDungeonBossQuest",
+        "IsEquipedpItem",
+        "inflateEnd",
+        "png_crc_finish",
+        "TouchCharacterSelect",
+        "getItemCostumKind",
+        "inflateReset"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/free-touch-ui.c",
+      "functions": [
+        "FreeTouchUI",
+        "FreeIcon",
+        "FreeDefault",
+        "FreeDungeonUI",
+        "FreeStrenthenImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/free-main-ui.c",
+      "functions": [
+        "FreeMainUI"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/free-title.c",
+      "functions": [
+        "FreeTitle"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/fill-rect-shift-all-white.c",
+      "functions": [
+        "FillRectShiftAllWhite",
+        "DecideEnemyDiectPos",
+        "SetNextStatewithVal",
+        "AddGold",
+        "UseGold",
+        "GetEntityKindGroup",
+        "getPartNumInCostumeSortTable",
+        "AddControlStackEnemy",
+        "GetAISubState",
+        "getRelDirect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/is-heatable-entity-kind.c",
+      "functions": [
+        "IsHeatableEntityKind",
+        "EnemyAllKill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/change-to-vector.c",
+      "functions": [
+        "ChangeToVector",
+        "TouchPopupSelectCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/frame-go-cursor.c",
+      "functions": [
+        "FrameGoCursor",
+        "KeyQuestPrizeAllItem",
+        "CallPopupDelay"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-send-item.c",
+      "functions": [
+        "TouchSendItem",
+        "TouchSendGold",
+        "TrashItem",
+        "GetLevelDes",
+        "is8Drect",
+        "IsMovable"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-item-to-core-item.c",
+      "functions": [
+        "SetItemToCoreItem",
+        "DrawMainMenu",
+        "SetCoreItemToItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/is-strenthen-success.c",
+      "functions": [
+        "IsStrenthenSuccess",
+        "NetOK"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/end-main-menu.c",
+      "functions": [
+        "EndMainMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/get-item-equip-kind.c",
+      "functions": [
+        "getItemEquipKind",
+        "IsCorrectQuestNPC",
+        "png_crc_error",
+        "CorrectSuddenQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-cash-equip-one.c",
+      "functions": [
+        "GetCashEquipOne"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/image-load.c",
+      "functions": [
+        "ImageLoad"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/load-extream-skill-select.c",
+      "functions": [
+        "LoadExtreamSkillSelect",
+        "TouchETCMart"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/has-upgrade-job-quest.c",
+      "functions": [
+        "HasUpgradeJobQuest",
+        "getSubQuestCount",
+        "IsHasQuest",
+        "UpgradeJob"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-calculate-crc.c",
+      "functions": [
+        "png_calculate_crc"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/start-clet.c",
+      "functions": [
+        "startClet",
+        "SetSealedSlotOpen",
+        "ClosePopup",
+        "CallPopupFirst",
+        "SetMapMovewithFade"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-06/boss-ai.c",
+      "functions": [
+        "BossAI",
+        "OperateAggro",
+        "EnemyAI",
+        "RecallAttackable",
+        "RecallAI",
+        "RecallIsLoaded",
+        "GetEntityKind",
+        "LoadRecall"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-dungeon-record.c",
+      "functions": [
+        "KeyDungeonRecord",
+        "KeyDungeonDescript",
+        "TouchGraperSet",
+        "IsInHeatArea",
+        "FreeEvent",
+        "CallEffectSetFrame",
+        "GetEffectSetCount",
+        "DistanceUp"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/rotate-pos-ellipe.c",
+      "functions": [
+        "RotatePosEllipe",
+        "RotatePosNormal",
+        "RotatePos",
+        "ChangeRWide"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/pull-on-pivot.c",
+      "functions": [
+        "PullOnPivot",
+        "CallEffectSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/map-drop-item-count.c",
+      "functions": [
+        "MapDropItemCount",
+        "IsMovableSmallBlock",
+        "AddEffectSet",
+        "FreeMapUI",
+        "findExInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/indexed-image-free.c",
+      "functions": [
+        "IndexedImageFree",
+        "SetSubWayMapLimit",
+        "DrawMapBG"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/check-achieve.c",
+      "functions": [
+        "CheckAchieve"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-title-name.c",
+      "functions": [
+        "TouchTitleName",
+        "TouchMainMenuSubmenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/png-memcpy-check.c",
+      "functions": [
+        "png_memcpy_check",
+        "png_memset_check",
+        "InitNewGame",
+        "TelNumCheck",
+        "png_buffer_read_data"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-create-struct.c",
+      "functions": [
+        "png_create_struct"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-info-init-3.c",
+      "functions": [
+        "png_info_init_3"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/set-n-check-n-send-gold.c",
+      "functions": [
+        "SetNCheckNSendGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-combine-row.c",
+      "functions": [
+        "png_combine_row"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/cpy-formal-message.c",
+      "functions": [
+        "CpyFormalMessage",
+        "setNetData",
+        "FileRead"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/fill-rect-bit-black.c",
+      "functions": [
+        "FillRectBitBlack",
+        "GetItem",
+        "DrawDropItems",
+        "ItemOptionCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/formal-message2.c",
+      "functions": [
+        "FormalMessage2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-magic-give-item.c",
+      "functions": [
+        "LoadMagicGiveItem",
+        "LoadStrenthenItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-item-grade-name.c",
+      "functions": [
+        "GetItemGradeName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/run-alice-buff.c",
+      "functions": [
+        "runAliceBuff"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-write-pck.c",
+      "functions": [
+        "netWritePck",
+        "SocketConnectCB"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/key-net-notice.c",
+      "functions": [
+        "KeyNetNotice",
+        "IsMapBlock",
+        "getNPCName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/wine-set-cursor-target.c",
+      "functions": [
+        "WINESetCursorTarget",
+        "KeySMSRequestion",
+        "TouchFusion",
+        "KeyAlzzaPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/touch-present-box.c",
+      "functions": [
+        "TouchPresentBox",
+        "CallBackLitsen"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-upgrade-item.c",
+      "functions": [
+        "TouchUpgradeItem",
+        "TouchPreFixReset",
+        "KeyFusion2",
+        "KeyQuestPrizeSelectItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/packed-image-load-s.c",
+      "functions": [
+        "PackedImageLoad_s"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/touch-my-auction.c",
+      "functions": [
+        "TouchMyAuction",
+        "TouchAutionSearchResult",
+        "NetConnectCB"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-buff.c",
+      "functions": [
+        "TouchBuff"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-sell.c",
+      "functions": [
+        "TouchSell",
+        "TouchOptions",
+        "TouchProc"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/sound-play.c",
+      "functions": [
+        "SoundPlay",
+        "KeyDungeonMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-cool-digit.c",
+      "functions": [
+        "DrawCoolDigit",
+        "QuestValCheck_UseItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-time.c",
+      "functions": [
+        "DrawTime"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/wide-mode-change.c",
+      "functions": [
+        "WideModeChange"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/init-frame.c",
+      "functions": [
+        "InitFrame"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/load-enemys.c",
+      "functions": [
+        "LoadEnemys",
+        "KeyWorldMap",
+        "DrawWorldMap",
+        "DrawMiniMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/sound-call.c",
+      "functions": [
+        "SoundCall"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/handle-clet-event.c",
+      "functions": [
+        "handleCletEvent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-target-item-icon.c",
+      "functions": [
+        "LoadTargetItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-skill-icon.c",
+      "functions": [
+        "LoadSkillIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-chro-shop-item-icon.c",
+      "functions": [
+        "LoadChroShopItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/end-event.c",
+      "functions": [
+        "EndEvent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-patrol.c",
+      "functions": [
+        "SetPatrol"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/can-get-item-kind.c",
+      "functions": [
+        "CanGetItemKind"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-main-menu-char.c",
+      "functions": [
+        "TouchMainMenuChar"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/load-event-table.c",
+      "functions": [
+        "LoadEventTable",
+        "LoadSysEV"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/load-illust.c",
+      "functions": [
+        "LoadIllust",
+        "LoadFace"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/effect-loadall.c",
+      "functions": [
+        "EffectLoadall",
+        "LoadimgData",
+        "IndexedImageLoad"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-ex-inven-data.c",
+      "functions": [
+        "LoadExInvenData",
+        "SaveExInvenData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/save-option.c",
+      "functions": [
+        "SaveOption",
+        "LoadDefaultUI",
+        "LoadDungeonUI"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/load-strenthen-image.c",
+      "functions": [
+        "LoadStrenthenImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/load-main-ui.c",
+      "functions": [
+        "LoadMainUI"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/load-title.c",
+      "functions": [
+        "LoadTitle"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/has-save-data.c",
+      "functions": [
+        "HasSaveData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-xion-skill-index.c",
+      "functions": [
+        "SetXionSkillIndex"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/get-touch-area-ex.c",
+      "functions": [
+        "GetTouchAreaEx",
+        "GetTouchAreaNewEx",
+        "SetTouchAreaEx",
+        "SetTouchAreaNewEx"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/effect-stack-check.c",
+      "functions": [
+        "EffectStackCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24-height.c",
+      "functions": [
+        "DrawUIBox24Height"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-set-item-eff.c",
+      "functions": [
+        "LoadSetItemEff"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24-height-alpha.c",
+      "functions": [
+        "DrawUIBox24HeightAlpha"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24-width3.c",
+      "functions": [
+        "DrawUIBox24Width3",
+        "DrawUIBox8Width"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/get-map-name-indata.c",
+      "functions": [
+        "getMapNameIndata"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-ui-pos-l2-r.c",
+      "functions": [
+        "TouchUIPosL2R"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-digit24alpha.c",
+      "functions": [
+        "DrawDigit24alpha"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-buff.c",
+      "functions": [
+        "SetBuff"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-compare-xion.c",
+      "functions": [
+        "SetCompareXion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-drop-item-name.c",
+      "functions": [
+        "DrawDropItemName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/load-logo.c",
+      "functions": [
+        "LoadLogo",
+        "LoadEmoticon",
+        "LoadTouchUI",
+        "LoadOptionImage",
+        "LoadWorldMapImage",
+        "LoadImageChroShop"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/set-touch-area-release0.c",
+      "functions": [
+        "SetTouchAreaRelease0",
+        "getWeaponKind",
+        "IsAlertMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/buy-item.c",
+      "functions": [
+        "BuyItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/free-skill.c",
+      "functions": [
+        "FreeSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-correct-total-exp.c",
+      "functions": [
+        "SetCorrectTotalExp",
+        "ResetStat"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/sub-quest-drop.c",
+      "functions": [
+        "SubQuestDrop",
+        "TouchDungeonRecordSearch"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/xion-not-in.c",
+      "functions": [
+        "XionNotIn"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-next-alice-buff.c",
+      "functions": [
+        "setNextAliceBuff",
+        "SetReadyDirect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-harbor.c",
+      "functions": [
+        "KeyHarbor",
+        "RunInn"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/load-title-name-str.c",
+      "functions": [
+        "LoadTitleNameStr"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-xion-base-costume.c",
+      "functions": [
+        "SetXionBaseCostume"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-map.c",
+      "functions": [
+        "QuestValCheck_Map",
+        "QuestValCheck_Location"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-recall-stat.c",
+      "functions": [
+        "SetRecallStat"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/load-balance.c",
+      "functions": [
+        "LoadBalance"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/get-cash-item-code.c",
+      "functions": [
+        "getCashItemCode",
+        "ChangePhoneNumber",
+        "NetHeaderCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-cash-equip.c",
+      "functions": [
+        "GetCashEquip"
+      ],
+      "args": [
+        "-fno-sched-critical-path-heuristic"
+      ]
+    },
+    {
+      "source": "decomp/module-27/touch-select-change-job.c",
+      "functions": [
+        "TouchSelectChangeJob",
+        "TouchSelectChangeJobTemp"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/set-game-tip.c",
+      "functions": [
+        "SetGameTip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-skill-type.c",
+      "functions": [
+        "DrawSkillType"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/load-dungeon.c",
+      "functions": [
+        "LoadDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/swap-entity.c",
+      "functions": [
+        "SwapEntity"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/get-defense.c",
+      "functions": [
+        "getDefense"
+      ],
+      "args": [
+        "-fno-tree-ter"
+      ]
+    },
+    {
+      "source": "decomp/module-27/init-game-data.c",
+      "functions": [
+        "InitGameData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/set-dungeon-room-monster.c",
+      "functions": [
+        "SetDungeonRoomMonster"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-quest-prize-skill-potint.c",
+      "functions": [
+        "DrawQuestPrizeSkillPotint"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/load-effect-set.c",
+      "functions": [
+        "LoadEffectSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/load-entity-data.c",
+      "functions": [
+        "LoadEntityData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/load-fuction-dial.c",
+      "functions": [
+        "LoadFuctionDial"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/get-map-name.c",
+      "functions": [
+        "getMapName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/get-map-name.c",
+      "functions": [
+        "getMapNameNkind"
+      ],
+      "args": [
+        "-DMAP_WITH_KIND"
+      ]
+    },
+    {
+      "source": "decomp/module-07/load-event.c",
+      "functions": [
+        "LoadEvent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/load-descript.c",
+      "functions": [
+        "LoadDescript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/load-enemy-kind-a.c",
+      "functions": [
+        "LoadEnemyKindA",
+        "LoadHairStyle"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/load-map-ui.c",
+      "functions": [
+        "LoadMapUI"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/packed-image-load.c",
+      "functions": [
+        "PackedImageLoad"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/packed-image-load.c",
+      "functions": [
+        "PackedAlphaImageLoad"
+      ],
+      "args": [
+        "-DALPHA_IMAGES"
+      ]
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-dungeon-clear.c",
+      "functions": [
+        "QuestValCheck_DungeonClear"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-dungeon-clear.c",
+      "functions": [
+        "QuestValCheck_EnemyTownClear"
+      ],
+      "args": [
+        "-DENEMY_TOWN_QUEST"
+      ]
+    },
+    {
+      "source": "decomp/module-11/set-item-data-separate.c",
+      "functions": [
+        "SetItemDataSeparate"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/load-map-image.c",
+      "functions": [
+        "LoadMapImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/get-title-name-str.c",
+      "functions": [
+        "GetTitleNameStr"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/can-equipable.c",
+      "functions": [
+        "CanEquipable"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/get-random-map.c",
+      "functions": [
+        "GetRandomMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-xion-costume.c",
+      "functions": [
+        "SetXionCostume"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-item-name.c",
+      "functions": [
+        "getItemName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-chro-shop-item-detail-data.c",
+      "functions": [
+        "SetChroShopItemDetailData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-net-menu.c",
+      "functions": [
+        "TouchNetMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-20/touch-title-menu.c",
+      "functions": [
+        "TouchTitleMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-arena-menu.c",
+      "functions": [
+        "KeyArenaMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/quest-inven-check.c",
+      "functions": [
+        "QuestInvenCheck",
+        "SquestShift",
+        "getNPCJobName",
+        "DeleteData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-scroll-bar.c",
+      "functions": [
+        "DrawScrollBar",
+        "DrawHScrollBar"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-my-inven.c",
+      "functions": [
+        "DrawMyInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-my-inven.c",
+      "functions": [
+        "DrawExInven2"
+      ],
+      "args": [
+        "-DEXTENDED_INVENTORY"
+      ]
+    },
+    {
+      "source": "decomp/module-11/load-fusion-item.c",
+      "functions": [
+        "LoadFusionItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/draw-balloon.c",
+      "functions": [
+        "DrawBalloon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-send-present.c",
+      "functions": [
+        "DrawSendPresent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/make-save-data.c",
+      "functions": [
+        "MakeSaveData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-sell-auction.c",
+      "functions": [
+        "TouchSellAuction"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/check-sudden-quest.c",
+      "functions": [
+        "CheckSuddenQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/touch-extream-skill-select1.c",
+      "functions": [
+        "TouchExtreamSkillSelect1"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-item-simple-box.c",
+      "functions": [
+        "DrawItemSimpleBox"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/draw-xion.c",
+      "functions": [
+        "DrawXion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-map-obj-base.c",
+      "functions": [
+        "DrawMapOBJBase"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-28/uncompress.c",
+      "functions": [
+        "uncompress",
+        "zmemcpy"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-00/jni-start-clet-n.c",
+      "functions": [
+        "Java_com_wine_chroisen2eng_Native_startCletN",
+        "Java_com_wine_chroisen2eng_Native_handleCletEventN",
+        "Java_com_wine_chroisen2eng_Native_timerCallbackN",
+        "Java_com_wine_chroisen2eng_Native_chargeN",
+        "Java_com_wine_chroisen2eng_Native_NetLitsenCallbackN",
+        "JNI_OnLoad",
+        "GetEnv",
+        "SetTimer",
+        "sendIBuyRequest",
+        "getResourceSize",
+        "getResource",
+        "getResourcePath",
+        "getDocumentFolder",
+        "WINEPlaySound",
+        "WINEStopSound",
+        "WINEVibrate",
+        "WINESetBrightness",
+        "WINEGetPhoneNumber",
+        "WINEGetPhoneModel",
+        "WINEconnect",
+        "WINEsendmsg",
+        "WINEclose",
+        "WINECallMCenter",
+        "WINEselectLanguage",
+        "GetLanguageChange",
+        "GetLanguage",
+        "WINEsetString",
+        "GetTextData",
+        "WINEgetStrLen",
+        "WINEgetStrWidth",
+        "WINEsetVIew",
+        "WINEsetGlobalColor",
+        "setIDInput",
+        "getID",
+        "setGoldInput",
+        "getGold",
+        "TabJoyView",
+        "UnityAdsView",
+        "UnityAds2View",
+        "AdMobView",
+        "AdmobMainView",
+        "AdmobFrontClearView",
+        "AdViewFreeFlag",
+        "GetUnityAdsPoint",
+        "GetUnityAds2Point",
+        "SetViewChange",
+        "SetEventChange",
+        "ViewAchieve",
+        "SetAchieve",
+        "TouchBackBtn",
+        "Java_com_wine_chroisen2eng_Native_TouchBackBtnN",
+        "SystemOut",
+        "SystemOut1",
+        "LoadTerms",
+        "GetTerms"
+      ],
+      "args": [
+        "-Ivendor/android-ndk-r10e/platforms/android-9/arch-arm/usr/include"
+      ]
+    },
+    {
+      "source": "decomp/module-18/png-create-read-struct.c",
+      "functions": [
+        "png_create_read_struct"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/png-read-palette.c",
+      "functions": [
+        "png_read_palette"
+      ],
+      "args": [
+        "-fno-crossjumping"
+      ]
+    },
+    {
+      "source": "decomp/module-27/load-ext-skill.c",
+      "functions": [
+        "LoadExtSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-make-rebirth-set.c",
+      "functions": [
+        "LoadMakeRebirthSet"
+      ],
+      "args": [
+        "-fno-tree-fre"
+      ]
+    },
+    {
+      "source": "decomp/module-01/get-job-name.c",
+      "functions": [
+        "getJobName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-ui-box24-width.c",
+      "functions": [
+        "DrawUIBox24Width",
+        "DrawUIBox24WidthB",
+        "DrawUIBox24WidthAlpha2",
+        "DrawVersion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/mc-fs-open.c",
+      "functions": [
+        "MC_fsOpen",
+        "RotatePosEntity"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-blur-all.c",
+      "functions": [
+        "DrawBlurAll",
+        "TouchAuction"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/select-practice.c",
+      "functions": [
+        "SelectPractice",
+        "SelectDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/get-net-notice.c",
+      "functions": [
+        "GetNetNotice"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-fusion.c",
+      "functions": [
+        "KeyFusion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-pre-fix-reset.c",
+      "functions": [
+        "KeyPreFixReset"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-item-first-option.c",
+      "functions": [
+        "DrawItemFirstOption"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24-width2.c",
+      "functions": [
+        "DrawUIBox24Width2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-npc-menu.c",
+      "functions": [
+        "TouchNpcMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-main-menu.c",
+      "functions": [
+        "TouchMainMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-small-base.c",
+      "functions": [
+        "DrawSmallBase"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-sell-auction.c",
+      "functions": [
+        "KeySellAuction"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-map.c",
+      "functions": [
+        "DrawMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/event-pos.c",
+      "functions": [
+        "EventPos"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/key-dungeon-record-search.c",
+      "functions": [
+        "KeyDungeonRecordSearch"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/touch-drag.c",
+      "functions": [
+        "Touch_Drag"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/add-control-stack.c",
+      "functions": [
+        "AddControlStack"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-short-cut.c",
+      "functions": [
+        "KeyShortCut"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-randon-request.c",
+      "functions": [
+        "NetRandonRequest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-popup-select-count.c",
+      "functions": [
+        "KeyPopupSelectCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-rebirth.c",
+      "functions": [
+        "KeyREBIRTH"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/scalling-sb.c",
+      "functions": [
+        "ScallingSB"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/get-genable-raandom-pos.c",
+      "functions": [
+        "getGenableRaandomPos"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-make-rebirth-set.c",
+      "functions": [
+        "TouchMakeRebirthSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-target-num.c",
+      "functions": [
+        "SetTargetNum"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-01/draw-digit.c",
+      "functions": [
+        "DrawDigit",
+        "DrawDigit24"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/state-change-to-others.c",
+      "functions": [
+        "StateChangeToOthers"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/trash-item-kind.c",
+      "functions": [
+        "TrashItemKind"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-main-menu-inven.c",
+      "functions": [
+        "DrawMainMenuInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/is-visible-round.c",
+      "functions": [
+        "IsVisibleRound"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/impact-entity.c",
+      "functions": [
+        "ImpactEntity"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-main-menu-skill.c",
+      "functions": [
+        "TouchMainMenuSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-alphabet2.c",
+      "functions": [
+        "DrawAlphabet2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu-char.c",
+      "functions": [
+        "KeyMainMenuChar"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/fill-rect-shift.c",
+      "functions": [
+        "FillRectShift"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/key-select-change-job.c",
+      "functions": [
+        "KeySelectChangeJob",
+        "KeySelectChangeJobTemp"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-11/add-drop-item-kind.c",
+      "functions": [
+        "AddDropItemKind"
+      ],
+      "args": [
+        "-fno-builtin-memcpy",
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-11/get-item-name-line-count.c",
+      "functions": [
+        "GetItemNameLineCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-etc.c",
+      "functions": [
+        "QuestValCheck_ETC"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/get-title-name-condition.c",
+      "functions": [
+        "GetTitleNameCondition"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-rotate-rect.c",
+      "functions": [
+        "DrawRotateRect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-npc-quest-list.c",
+      "functions": [
+        "DrawNPCQuestList"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu.c",
+      "functions": [
+        "KeyMainMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/key-main-quest-pop.c",
+      "functions": [
+        "KeyMainQuestPop"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-digit24text.c",
+      "functions": [
+        "DrawDigit24text"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-popup.c",
+      "functions": [
+        "TouchPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/draw-sub-quest-pop.c",
+      "functions": [
+        "DrawSubQuestPop"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-19/draw-sub-quest-coplete-pop.c",
+      "functions": [
+        "DrawSubQuestCopletePop"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-16/key-etc-mart.c",
+      "functions": [
+        "KeyETCMart"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-11/draw-upgrade-item2.c",
+      "functions": [
+        "DrawUpgradeItem2"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-13/draw-selected-title-name.c",
+      "functions": [
+        "DrawSelectedTitleName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-12/key-proc.c",
+      "functions": [
+        "KeyProc"
+      ],
+      "args": [
+        "-fno-sched-dep-count-heuristic",
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-11/get-item-kind-name.c",
+      "functions": [
+        "GetItemKindName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-28/inflate-init2.c",
+      "functions": [
+        "inflateInit2_"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/wine-rand.c",
+      "functions": [
+        "WINE_RAND"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/move-pos-y.c",
+      "functions": [
+        "MovePosY"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/root.c",
+      "functions": [
+        "ROOT"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-read-row.c",
+      "functions": [
+        "png_read_row"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-read-finish-row.c",
+      "functions": [
+        "png_read_finish_row"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-idle-slot-count.c",
+      "functions": [
+        "GetIdleSlotCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/draw-under-bar-text.c",
+      "functions": [
+        "DrawUnderBarText"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-costume-data.c",
+      "functions": [
+        "SetCostumeData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/get-entity-height.c",
+      "functions": [
+        "getEntityHeight"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/entity-dead-check.c",
+      "functions": [
+        "EntityDeadCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-formal-message2.c",
+      "functions": [
+        "DrawFormalMessage2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/draw-effect-set.c",
+      "functions": [
+        "DrawEffectSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-chro-item-buy.c",
+      "functions": [
+        "KeyChroItemBuy"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-special-popup.c",
+      "functions": [
+        "TouchSpecialPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/load-entity.c",
+      "functions": [
+        "LoadEntity"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-chro-item-get.c",
+      "functions": [
+        "DrawChroItemGet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-26/make-plte.c",
+      "functions": [
+        "Make_PLTE"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-npc-menu-title.c",
+      "functions": [
+        "DrawNpcMenuTitle"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-16/key-aution-search-result.c",
+      "functions": [
+        "KeyAutionSearchResult"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/check-main-quest.c",
+      "functions": [
+        "CheckMainQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-29/mc-grp-fill-rect.c",
+      "functions": [
+        "MC_grpFillRect"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-16/key-my-auction.c",
+      "functions": [
+        "KeyMyAuction"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/draw-attackec-effect.c",
+      "functions": [
+        "DrawAttackecEffect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24-width-alpha.c",
+      "functions": [
+        "DrawUIBox24WidthAlpha"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-arena-menu.c",
+      "functions": [
+        "DrawArenaMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/draw-main-quest-pop.c",
+      "functions": [
+        "DrawMainQuestPop"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-mart.c",
+      "functions": [
+        "DrawMart"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-npc-menu.c",
+      "functions": [
+        "DrawNPCMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-select-box.c",
+      "functions": [
+        "DrawSelectBox"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/key-sub-quest-coplete.c",
+      "functions": [
+        "KeySubQuestCoplete"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-20/key-title-menu.c",
+      "functions": [
+        "KeyTitleMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/load-skill.c",
+      "functions": [
+        "LoadSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/run-short-cut.c",
+      "functions": [
+        "RunShortCut"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/set-touch-ui-area.c",
+      "functions": [
+        "SetTouchUIArea"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/update-character-data.c",
+      "functions": [
+        "UpdateCharacterData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-magic-give.c",
+      "functions": [
+        "DrawMagicGive"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-digit-pad.c",
+      "functions": [
+        "DrawDigitPad"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/make-dungeon.c",
+      "functions": [
+        "MakeDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/draw-parts.c",
+      "functions": [
+        "DrawParts"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/loading-state-changing.c",
+      "functions": [
+        "LoadingStateChanging"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-item-popup.c",
+      "functions": [
+        "DrawItemPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/load-map.c",
+      "functions": [
+        "LoadMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/entity-count-check.c",
+      "functions": [
+        "EntityCountCheck",
+        "getActEvent",
+        "DrawDialog",
+        "ParseScript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-descript-a.c",
+      "functions": [
+        "DrawDescriptA"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-ex-inven-deatil.c",
+      "functions": [
+        "DrawExInvenDeatil"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-title-name.c",
+      "functions": [
+        "DrawTitleName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu-inven.c",
+      "functions": [
+        "KeyMainMenuInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/drop-item-in-enemy-dead.c",
+      "functions": [
+        "DropItemInEnemyDead"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/state-change-one-self.c",
+      "functions": [
+        "StateChangeOneSelf"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-net-menu.c",
+      "functions": [
+        "DrawNetMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/set-descript.c",
+      "functions": [
+        "setDescript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-popup-confirm.c",
+      "functions": [
+        "DrawPopupConfirm"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-graper-set.c",
+      "functions": [
+        "DrawGraperSet",
+        "DrawPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/entity-state-frame-go.c",
+      "functions": [
+        "EntityStateFrameGo"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/run-event.c",
+      "functions": [
+        "RunEvent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-skill-describ.c",
+      "functions": [
+        "DrawSkillDescrib"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/load-data.c",
+      "functions": [
+        "LoadData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/draw-dungeon-record-search.c",
+      "functions": [
+        "DrawDungeonRecordSearch"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/draw-emoticon.c",
+      "functions": [
+        "DrawEmoticon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-main-menu-char.c",
+      "functions": [
+        "DrawMainMenuChar"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/operate-attack-kind.c",
+      "functions": [
+        "OperateAttackKind"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-main-menu-equip.c",
+      "functions": [
+        "DrawMainMenuEquip",
+        "DrawMainMenuSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/reset-skill.c",
+      "functions": [
+        "ResetSkill",
+        "DrawAppfree",
+        "KeyExtreamModeCall1",
+        "TouchCellAuctionSetGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-attacked-effect.c",
+      "functions": [
+        "SetAttackedEffect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-extream-skill.c",
+      "functions": [
+        "SetExtreamSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-read-start-row.c",
+      "functions": [
+        "png_read_start_row"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/load-entity-frame-data.c",
+      "functions": [
+        "LoadEntityFrameData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-equipable-item.c",
+      "functions": [
+        "LoadEquipableItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-28/inflate.c",
+      "functions": [
+        "inflate",
+        "inflate_table",
+        "inflate_fast",
+        "crc32",
+        "fixedtables",
+        "updatewindow"
+      ],
+      "args": [
+        "-Idecomp/module-28/zlib/sys",
+        "-fno-inline",
+        "-w"
+      ]
+    },
+    {
+      "source": "decomp/module-20/key-options.c",
+      "functions": [
+        "keyOptions"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-main-menu-sub-menu.c",
+      "functions": [
+        "DrawMainMenuSubMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/touch-press.c",
+      "functions": [
+        "Touch_Press"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-20/draw-title-menu.c",
+      "functions": [
+        "DrawTitleMenu",
+        "DrawCharacterSelect",
+        "DrawOption"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/key-dungeon-info.c",
+      "functions": [
+        "KeyDungeonInfo"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-screen-fade.c",
+      "functions": [
+        "DrawScreenFade"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/set-illust.c",
+      "functions": [
+        "setIllust"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-strenthen.c",
+      "functions": [
+        "TouchStrenthen"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-item-icon.c",
+      "functions": [
+        "LoadItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-etc-item.c",
+      "functions": [
+        "LoadETCItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/frame-go-drop-item.c",
+      "functions": [
+        "FrameGoDropItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-get-item.c",
+      "functions": [
+        "QuestValCheck_GetItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/check-sys-event-position.c",
+      "functions": [
+        "CheckSysEventPosition"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-backword.c",
+      "functions": [
+        "NetBackword"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-effect-sets.c",
+      "functions": [
+        "DrawEffectSets",
+        "ModeSearch"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/get-touch-area-release.c",
+      "functions": [
+        "GetTouchAreaRelease"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-my-auction.c",
+      "functions": [
+        "DrawMyAuction"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-item-descript-line.c",
+      "functions": [
+        "GetItemDescriptLine"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-08/file-open.c",
+      "functions": [
+        "FileOpen"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/make-item-pre-fix.c",
+      "functions": [
+        "MakeItemPreFix",
+        "DrawItemKind",
+        "Prob4StrengthenCritical",
+        "Prob4Strengthen",
+        "GiveMagic",
+        "DrawItemDescript",
+        "GetItemKindCount",
+        "GetCashEquipKindNumber",
+        "GetCashEquipDetailNumber",
+        "getItemKindFusoinup",
+        "getSetItemEff",
+        "getMakeRebirthSetRequestItemCount",
+        "GetItemLevel",
+        "LoadStrenthenCoreItem",
+        "LoadMagicCoreItem",
+        "LoadMartItem",
+        "KeyMoveDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-18/png-read-filter-row.c",
+      "functions": [
+        "png_read_filter_row"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-item-grade.c",
+      "functions": [
+        "GetItemGrade"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/set-save-dataindex.c",
+      "functions": [
+        "setSaveDataindex"
+      ],
+      "args": [
+        "-fno-builtin-memcpy"
+      ]
+    },
+    {
+      "source": "decomp/module-11/load-equip-icon.c",
+      "functions": [
+        "LoadEquipIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/event-control.c",
+      "functions": [
+        "EventControl"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-10/set-wmap-current.c",
+      "functions": [
+        "setWmapCurrent",
+        "KeyGAMING"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-teleport.c",
+      "functions": [
+        "KeyTeleport"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-upgradable-item.c",
+      "functions": [
+        "LoadUpgradableItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/key-present-box.c",
+      "functions": [
+        "KeyPresentBox"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-select-item-icon.c",
+      "functions": [
+        "LoadSelectItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-aution-search-result.c",
+      "functions": [
+        "DrawAutionSearchResult"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-quest.c",
+      "functions": [
+        "KeyQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/run-script-skip.c",
+      "functions": [
+        "RunScriptSkip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/dialog-new-line.c",
+      "functions": [
+        "DialogNewLine"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/run-script.c",
+      "functions": [
+        "RunScript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-chro-shop.c",
+      "functions": [
+        "DrawChroShop"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-main-menu-quest.c",
+      "functions": [
+        "DrawMainMenuQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/make-packet.c",
+      "functions": [
+        "MakePacket"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/set-quest-data.c",
+      "functions": [
+        "setQuestData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-26/wmi-decode-indexed.c",
+      "functions": [
+        "WMI_Decode_indexed"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-equip.c",
+      "functions": [
+        "SetEquip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-enemy-attack-pos.c",
+      "functions": [
+        "SetEnemyAttackPos"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/load-buff-image.c",
+      "functions": [
+        "LoadBuffImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/load-info.c",
+      "functions": [
+        "LoadInfo"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-ai-state.c",
+      "functions": [
+        "SetAIState"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-select-item.c",
+      "functions": [
+        "SetSelectItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-28/adler32.c",
+      "functions": [
+        "adler32"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/draw-dungeon-descript.c",
+      "functions": [
+        "DrawDungeonDescript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/draw-net-notice.c",
+      "functions": [
+        "DrawNetNotice"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/load-option.c",
+      "functions": [
+        "LoadOption"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/load-event-entity.c",
+      "functions": [
+        "LoadEventEntity"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-job-name.c",
+      "functions": [
+        "DrawJobName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-request.c",
+      "functions": [
+        "NetRequest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-attack-recall.c",
+      "functions": [
+        "SetAttackRecall"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-01/draw-quest-prize-select-item.c",
+      "functions": [
+        "DrawQuestPrizeSelectItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-recv-pck.c",
+      "functions": [
+        "netRecvPck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/load-np-ckind-change.c",
+      "functions": [
+        "LoadNPCkindChange"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-popup.c",
+      "functions": [
+        "KeyPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/load-sub-quest.c",
+      "functions": [
+        "LoadSubQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-main-menu-icon.c",
+      "functions": [
+        "DrawMainMenuIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/load-np-ckind.c",
+      "functions": [
+        "LoadNPCkind"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-drop-item.c",
+      "functions": [
+        "DrawDropItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-item-icon.c",
+      "functions": [
+        "DrawItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/load-npc-quest-list.c",
+      "functions": [
+        "LoadNPCQuestList"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/draw-dungeon-in-popup.c",
+      "functions": [
+        "DrawDungeonInPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-20/draw-logo.c",
+      "functions": [
+        "DrawLogo"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-sub-way-map.c",
+      "functions": [
+        "DrawSubWayMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/load-short-cut-image.c",
+      "functions": [
+        "LoadShortCutImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24fix.c",
+      "functions": [
+        "DrawUIBox24fix"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-send-presnet.c",
+      "functions": [
+        "KeySendPresnet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-chro-shop-item-descript.c",
+      "functions": [
+        "DrawChroShopItemDescript"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-title-name-detail.c",
+      "functions": [
+        "DrawTitleNameDetail"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-world-map-icon.c",
+      "functions": [
+        "DrawWorldMapIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/draw-extream-skill-select2.c",
+      "functions": [
+        "DrawExtreamSkillSelect2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-rebirth.c",
+      "functions": [
+        "DrawREBIRTH"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-ex-inven.c",
+      "functions": [
+        "DrawExInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24alpha.c",
+      "functions": [
+        "DrawUIBox24alpha"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-use-bag.c",
+      "functions": [
+        "DrawUseBag"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/init-event-dialog.c",
+      "functions": [
+        "InitEventDialog"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-alzza-popup.c",
+      "functions": [
+        "DrawAlzzaPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-26/wmi-alpha-decode.c",
+      "functions": [
+        "WMI_AlphaDecode"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-magic-give.c",
+      "functions": [
+        "KeyMagicGive"
+      ],
+      "args": [
+        "-fno-tree-reassoc"
+      ]
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24.c",
+      "functions": [
+        "DrawUIBox24"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/strengthen-att.c",
+      "functions": [
+        "StrengthenAtt",
+        "StrengthenDef",
+        "StrengthenVal",
+        "getPhisicalMinAtt",
+        "getPhisicalMaxAtt",
+        "getMagicalMinAtt",
+        "getMagicalMaxAtt",
+        "DrawSelectChangeJob",
+        "DrawExtreamSkillSelect1",
+        "DrawHairStyle",
+        "KeyHairStyle"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/draw-xion-dead.c",
+      "functions": [
+        "DrawXionDead"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-move-dungeon.c",
+      "functions": [
+        "DrawMoveDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-20/draw-title.c",
+      "functions": [
+        "DrawTitle"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-extream-mode-call2.c",
+      "functions": [
+        "DrawExtreamModeCall2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-send-item.c",
+      "functions": [
+        "DrawSendItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-buff.c",
+      "functions": [
+        "DrawBuff"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-26/wmi-decode.c",
+      "functions": [
+        "WMI_Decode"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/draw-dungeon-map.c",
+      "functions": [
+        "DrawDungeonMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/load-main-quest.c",
+      "functions": [
+        "LoadMainQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/decide-rel-pos.c",
+      "functions": [
+        "DecideRelPos"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/draw-present-box.c",
+      "functions": [
+        "DrawPresentBox"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-npc-menu.c",
+      "functions": [
+        "KeyNpcMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/edit-touch-area-ex.c",
+      "functions": [
+        "EditTouchAreaEx"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/drop-equip-item.c",
+      "functions": [
+        "DropEquipItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-ex-inven2.c",
+      "functions": [
+        "KeyExInven2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/main.c",
+      "functions": [
+        "Main"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-zone-map.c",
+      "functions": [
+        "DrawZoneMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-special-popup.c",
+      "functions": [
+        "DrawSpecialPopup",
+        "InitBlend",
+        "DrawAlphabet",
+        "DrawFormalMessage",
+        "SetFusion",
+        "GetMyRandomEquip",
+        "SetQuestPrizeSelectedItem",
+        "DrawDescriptBox",
+        "DrawDescript",
+        "DrawUI",
+        "DrawCriticalNew"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/use-item.c",
+      "functions": [
+        "UseItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-strenthening.c",
+      "functions": [
+        "DrawStrenthening"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-forword.c",
+      "functions": [
+        "NetForword"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/from-ex-inven.c",
+      "functions": [
+        "FromExInven"
+      ],
+      "args": [
+        "-fno-tree-ter"
+      ]
+    },
+    {
+      "source": "decomp/module-11/check-drop-item.c",
+      "functions": [
+        "CheckDropItem"
+      ],
+      "args": [
+        "-fno-tree-forwprop"
+      ]
+    },
+    {
+      "source": "decomp/module-11/get-item-slot-num.c",
+      "functions": [
+        "GetItemSlotNum"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/muldi3.c",
+      "functions": [
+        "__muldi3"
+      ],
+      "profileArgs": [
+        "-mbionic",
+        "-mthumb",
+        "-march=armv5te",
+        "-mfloat-abi=soft",
+        "-mfpu=vfp",
+        "-mtls-dialect=gnu",
+        "-O2",
+        "-Os",
+        "-O2",
+        "-O2",
+        "-Os",
+        "-fno-short-enums",
+        "-fbuilding-libgcc",
+        "-fno-stack-protector",
+        "-funwind-tables",
+        "-fPIC",
+        "-fno-inline"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/get-closest-beatable-enemy-indirect.c",
+      "functions": [
+        "GetClosestBeatableEnemyIndirect",
+        "GetClosestBeatableEnemy"
+      ],
+      "args": [
+        "-fno-tree-coalesce-vars"
+      ]
+    },
+    {
+      "source": "decomp/module-11/load-present-item.c",
+      "functions": [
+        "LoadPresentItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/touch-release.c",
+      "functions": [
+        "Touch_Release"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-sell-auction-item.c",
+      "functions": [
+        "LoadSellAuctionItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-selected-item-icon.c",
+      "functions": [
+        "LoadSelectedItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-enemy-dead.c",
+      "functions": [
+        "QuestValCheck_EnemyDead"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-target-item2-icon.c",
+      "functions": [
+        "LoadTargetItem2Icon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-sub-way-mini-map.c",
+      "functions": [
+        "DrawSubWayMiniMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/enemy-move.c",
+      "functions": [
+        "EnemyMove"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-chro-shop.c",
+      "functions": [
+        "TouchChroShop"
+      ],
+      "args": [
+        "-DTOUCH_CHRO_SHOP_UNIT"
+      ]
+    },
+    {
+      "source": "decomp/module-16/key-mart.c",
+      "functions": [
+        "KeyMart"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-item-name.c",
+      "functions": [
+        "DrawItemName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/draw-dungeon-info.c",
+      "functions": [
+        "DrawDungeonInfo"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-sell.c",
+      "functions": [
+        "DrawSell"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-25/wine-draw-line-dot.c",
+      "functions": [
+        "WINE_DrawLineDot"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu-equip.c",
+      "functions": [
+        "KeyMainMenuEquip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/set-descript-a.c",
+      "functions": [
+        "setDescriptA"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-fusion.c",
+      "functions": [
+        "DrawFusion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/move-pos-x.c",
+      "functions": [
+        "MovePosX"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-etc-mart.c",
+      "functions": [
+        "DrawETCMart"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-item-kind.c",
+      "functions": [
+        "getItemKind"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-sell-auction.c",
+      "functions": [
+        "DrawSellAuction"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/set-touch-area.c",
+      "functions": [
+        "SetTouchArea"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-strenthen.c",
+      "functions": [
+        "KeyStrenthen"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-map-obj.c",
+      "functions": [
+        "DrawMapOBJ"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-fusioning.c",
+      "functions": [
+        "DrawFusioning"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-inven.c",
+      "functions": [
+        "DrawInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw2-nd-stat.c",
+      "functions": [
+        "Draw2NDStat"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/draw-dungeon-record.c",
+      "functions": [
+        "DrawDungeonRecord"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-extream-mode-call1.c",
+      "functions": [
+        "DrawExtreamModeCall1"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/draw-motion.c",
+      "functions": [
+        "DrawMotion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu-skill.c",
+      "functions": [
+        "KeyMainMenuSkill"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/operate-frame-attibute.c",
+      "functions": [
+        "OperateFrameAttibute"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-strenthen.c",
+      "functions": [
+        "DrawStrenthen"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/draw-entity-name-scaled.c",
+      "functions": [
+        "DrawEntityNameScaled"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-chro-item-buy.c",
+      "functions": [
+        "DrawChroItemBuy"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-make-rebirth-set.c",
+      "functions": [
+        "DrawMakeRebirthSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/pull-entity-on-pivot.c",
+      "functions": [
+        "PullEntityOnPivot"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/formal-message.c",
+      "functions": [
+        "FormalMessage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/set-n-send-item.c",
+      "functions": [
+        "SetNSendItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/get-touch-area.c",
+      "functions": [
+        "GetTouchArea"
+      ],
+      "args": [
+        "-fno-tree-pre",
+        "-fno-if-conversion",
+        "-fno-if-conversion2"
+      ]
+    },
+    {
+      "source": "decomp/module-27/get-skill-index-in-all.c",
+      "functions": [
+        "getSkillIndexInAll"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/set-touch-area-release.c",
+      "functions": [
+        "SetTouchAreaRelease"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-strenthen.c",
+      "functions": [
+        "SetStrenthen"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/draw-digit-timer.c",
+      "functions": [
+        "DrawDigitTimer"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-get-item-total.c",
+      "functions": [
+        "QuestValCheck_GetItemTotal"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/dungeon-in.c",
+      "functions": [
+        "DungeonIn"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/load-sudden-quest-data.c",
+      "functions": [
+        "LoadSuddenQuestData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/key-dungeon-in-popup.c",
+      "functions": [
+        "KeyDungeonInPopup"
+      ],
+      "args": [
+        "-fno-if-conversion"
+      ]
+    },
+    {
+      "source": "decomp/module-02/get-next-state.c",
+      "functions": [
+        "GetNextState"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-17/operate-ani-digit.c",
+      "functions": [
+        "OperateAniDigit"
+      ],
+      "args": [
+        "-fno-if-conversion",
+        "-fno-sched-critical-path-heuristic",
+        "-fno-sched-last-insn-heuristic",
+        "-DCLOSE_UNIT=23"
+      ]
+    },
+    {
+      "source": "decomp/module-11/load-pre-fix-reset-item.c",
+      "functions": [
+        "LoadPreFixResetItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-chro-item-need-slot.c",
+      "functions": [
+        "GetChroItemNeedSlot"
+      ],
+      "args": [
+        "-fno-ivopts"
+      ]
+    },
+    {
+      "source": "decomp/module-01/key-graper-set.c",
+      "functions": [
+        "KeyGraperSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-magic-give.c",
+      "functions": [
+        "TouchMagicGive"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/np-chas-completing-quest.c",
+      "functions": [
+        "NPChasCompletingQuest"
+      ],
+      "args": [
+        "-fno-tree-loop-optimize",
+        "-fno-tree-ter",
+        "-fno-tree-pre"
+      ]
+    },
+    {
+      "source": "decomp/module-11/key-use-bag.c",
+      "functions": [
+        "KeyUseBag"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-npc.c",
+      "functions": [
+        "QuestValCheck_NPC"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-alice-item.c",
+      "functions": [
+        "LoadAliceItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/key-xion-dead.c",
+      "functions": [
+        "KeyXionDead"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-main-menu-equip.c",
+      "functions": [
+        "TouchMainMenuEquip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/draw-boss-alert.c",
+      "functions": [
+        "DrawBossAlert"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/app-main.c",
+      "functions": [
+        "App_Main"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/load-sub-quest-event.c",
+      "functions": [
+        "LoadSubQuestEvent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-item-optionval.c",
+      "functions": [
+        "getItemOptionval"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-main-base.c",
+      "functions": [
+        "DrawMainBase"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/check-n-call-new-sub-quest.c",
+      "functions": [
+        "CheckNCallNewSubQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/get-dungeon-gold.c",
+      "functions": [
+        "GetDungeonGold",
+        "DrawDungeonUI"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-sell.c",
+      "functions": [
+        "KeySell"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-quest-prize-all-item.c",
+      "functions": [
+        "DrawQuestPrizeAllItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/init-game.c",
+      "functions": [
+        "InitGame"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-pre-fix-reset.c",
+      "functions": [
+        "DrawPreFixReset"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-short-cut.c",
+      "functions": [
+        "DrawShortCut"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/fill-octagon.c",
+      "functions": [
+        "FillOctagon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu-submenu.c",
+      "functions": [
+        "KeyMainMenuSubmenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-ui-pos-default-set.c",
+      "functions": [
+        "TouchUIPosDefaultSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-simple-skill-describ.c",
+      "functions": [
+        "DrawSimpleSkillDescrib"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-count-selector.c",
+      "functions": [
+        "DrawCountSelector"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-22/draw-ui-box24-tab.c",
+      "functions": [
+        "DrawUIBox24Tab"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-my-inven.c",
+      "functions": [
+        "KeyMyInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-make-rebirth-set.c",
+      "functions": [
+        "KeyMakeRebirthSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/free-entity-data.c",
+      "functions": [
+        "FreeEntityData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-upgrade-item.c",
+      "functions": [
+        "DrawUpgradeItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-motion-blur-all.c",
+      "functions": [
+        "DrawMotionBlurAll"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-game-tip.c",
+      "functions": [
+        "DrawGameTip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-quest-prize-stat-potint.c",
+      "functions": [
+        "DrawQuestPrizeStatPotint"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-17/draw-reverse.c",
+      "functions": [
+        "DrawReverse"
+      ],
+      "args": [
+        "-fno-if-conversion"
+      ]
+    },
+    {
+      "source": "decomp/module-19/is-complete-quest-condition.c",
+      "functions": [
+        "IsCompleteQuestCondition"
+      ],
+      "args": [
+        "-fno-tree-ter"
+      ]
+    },
+    {
+      "source": "decomp/module-05/get-skill-att-val.c",
+      "functions": [
+        "getSkillAttVal"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-alice-buff.c",
+      "functions": [
+        "setAliceBuff"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/auto-move-check1.c",
+      "functions": [
+        "AutoMoveCheck1",
+        "AutoMoveCheck3"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/touch-ui-edit.c",
+      "functions": [
+        "TouchUIEdit"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/key-boss-alert.c",
+      "functions": [
+        "KeyBossAlert"
+      ],
+      "args": [
+        "-fno-if-conversion"
+      ]
+    },
+    {
+      "source": "decomp/module-13/key-title-name.c",
+      "functions": [
+        "KeyTitleName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-send-item.c",
+      "functions": [
+        "KeySendItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-20/key-character-select.c",
+      "functions": [
+        "KeyCharacterSelect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-ui-edit.c",
+      "functions": [
+        "DrawUIEdit"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/key-extream-skill-select1.c",
+      "functions": [
+        "KeyExtreamSkillSelect1"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/input-direct.c",
+      "functions": [
+        "InputDirect"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/set-menu-state-val.c",
+      "functions": [
+        "SetMenuStateVal"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/timer-cb.c",
+      "functions": [
+        "TimerCB"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/set-dungeon.c",
+      "functions": [
+        "SetDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/map-move-to-dungeon.c",
+      "functions": [
+        "MapMoveToDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-02/load-map-fade-out.c",
+      "functions": [
+        "LoadMapFadeOut"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/operate-dungeon.c",
+      "functions": [
+        "OperateDungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/load-entitys-image.c",
+      "functions": [
+        "LoadEntitysImage"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/enemy-dead-indungeon.c",
+      "functions": [
+        "EnemyDeadIndungeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-ai-sub-state.c",
+      "functions": [
+        "SetAISubState"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-03/map-move-dugeon.c",
+      "functions": [
+        "MapMoveDugeon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/state-go-effect-set.c",
+      "functions": [
+        "StateGoEffectSet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/frame-go-entitys-asm.c",
+      "functions": [
+        "FrameGoEntitys"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/get-title-name-level.c",
+      "functions": [
+        "getTitleNameLevel"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-short-cut-item-cool-timekind.c",
+      "functions": [
+        "getShortCutItemCoolTimekind",
+        "Endfusion",
+        "EndPreFixReset",
+        "SetTempSavedItem",
+        "GetItemSlotPos"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/get-obj-bottom-pos.c",
+      "functions": [
+        "getOBJBottomPos"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-prefix.c",
+      "functions": [
+        "getPrefix"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-07/reset-event.c",
+      "functions": [
+        "resetEvent"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-item-name-with-gold.c",
+      "functions": [
+        "DrawItemNameWithGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/call-warp.c",
+      "functions": [
+        "CallWarp"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/wine-set-cursor.c",
+      "functions": [
+        "WINESetCursor"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-blur-all-new.c",
+      "functions": [
+        "DrawBlurAllNew"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-sms-input.c",
+      "functions": [
+        "KeySMSInput"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/save-data.c",
+      "functions": [
+        "SaveData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/wine-flush.c",
+      "functions": [
+        "WINE_Flush"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/call-popup.c",
+      "functions": [
+        "CallPopup"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-cursor.c",
+      "functions": [
+        "DrawCursor"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/change-scope.c",
+      "functions": [
+        "ChangeScope"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-crack-reck.c",
+      "functions": [
+        "DrawCrackReck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-21/get-cross-area.c",
+      "functions": [
+        "getCrossArea"
+      ]
+    },
+    {
+      "source": "decomp/module-11/get-item-count-in-ex-inven.c",
+      "functions": [
+        "GetItemCountInExInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-main-menu-quest.c",
+      "functions": [
+        "KeyMainMenuQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/key-extream-skill-select2.c",
+      "functions": [
+        "KeyExtreamSkillSelect2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/check-title-name.c",
+      "functions": [
+        "CheckTitleName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/key-extream-mode-call2.c",
+      "functions": [
+        "KeyExtreamModeCall2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-ex-inven.c",
+      "functions": [
+        "KeyExInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/get-exp.c",
+      "functions": [
+        "GetExp"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/draw-sms-input.c",
+      "functions": [
+        "DrawSMSInput"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/auto-move-check0.c",
+      "functions": [
+        "AutoMoveCheck0",
+        "AutoMoveCheck2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/setfusion-end.c",
+      "functions": [
+        "SetfusionEnd"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-upgrade-item2.c",
+      "functions": [
+        "KeyUpgradeItem2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/in-to-ex-inven.c",
+      "functions": [
+        "InToExInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-net-menu.c",
+      "functions": [
+        "KeyNetMenu"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-chro-shop.c",
+      "functions": [
+        "KeyChroShop"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-main-menu-inven.c",
+      "functions": [
+        "TouchMainMenuInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-item-data-slot.c",
+      "functions": [
+        "SetItemDataSlot"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-item-data-p.c",
+      "functions": [
+        "SetItemDataP"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-item-data-in-load-data.c",
+      "functions": [
+        "SetItemDataInLoadData"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-idle-slot-num.c",
+      "functions": [
+        "GetIdleSlotNum",
+        "GetItemCount"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-ex-inven.c",
+      "functions": [
+        "TouchExInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/load-title-name-val.c",
+      "functions": [
+        "LoadTitleNameVal"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-ex-inven2.c",
+      "functions": [
+        "TouchExInven2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/getp-item.c",
+      "functions": [
+        "GetpItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/draw-chro-shop-tap.c",
+      "functions": [
+        "DrawChroShopTap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/get-temp-saved-item.c",
+      "functions": [
+        "GetTempSavedItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/is-grapable.c",
+      "functions": [
+        "IsGrapable"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-chro-shop.c",
+      "functions": [
+        "LoadChroShop"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/load-upgraded-item.c",
+      "functions": [
+        "LoadUpgradedItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/touch-my-inven.c",
+      "functions": [
+        "TouchMyInven"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/item-align.c",
+      "functions": [
+        "ItemAlign"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/np-chas-request-quest.c",
+      "functions": [
+        "NPChasRequestQuest"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-19/quest-val-check-map-clear.c",
+      "functions": [
+        "QuestValCheck_MapClear"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/set-map-move.c",
+      "functions": [
+        "SetMapMove"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/key-send-gold.c",
+      "functions": [
+        "KeySendGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/touch-mart.c",
+      "functions": [
+        "TouchMart"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-proc.c",
+      "functions": [
+        "NetProc"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-cell-auction-set-gold.c",
+      "functions": [
+        "DrawCellAuctionSetGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-enemy-town-tele-port-list.c",
+      "functions": [
+        "DrawEnemyTownTelePortList"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-dungeon-mini-map.c",
+      "functions": [
+        "DrawDungeonMiniMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-dungeon-tele-port-list.c",
+      "functions": [
+        "DrawDungeonTelePortList"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/draw-send-gold.c",
+      "functions": [
+        "DrawSendGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/dial-check.c",
+      "functions": [
+        "DialCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/map-move-check.c",
+      "functions": [
+        "MapMoveCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/draw-net-wait.c",
+      "functions": [
+        "DrawNetWait"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/is-movable-enemy.c",
+      "functions": [
+        "IsMovableEnemy"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-15/net-request-v.c",
+      "functions": [
+        "NetRequestV"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-harbor.c",
+      "functions": [
+        "DrawHarbor"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/touch-send-presnet.c",
+      "functions": [
+        "TouchSendPresnet"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/draw-tele-port-list.c",
+      "functions": [
+        "DrawTelePortList"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/npc-check.c",
+      "functions": [
+        "NpcCheck"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/key-sub-way-map.c",
+      "functions": [
+        "KeySubWayMap"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/fill-rect-c.c",
+      "functions": [
+        "FillRectC"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/unset-equip.c",
+      "functions": [
+        "UnsetEquip"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/set-passive-stat.c",
+      "functions": [
+        "SetPassiveStat"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/xion-alive.c",
+      "functions": [
+        "XionAlive"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/udivdi3.c",
+      "functions": [
+        "__udivdi3",
+        "__divdi3"
+      ],
+      "profileArgs": [
+        "-mbionic",
+        "-mthumb",
+        "-march=armv5te",
+        "-mfloat-abi=soft",
+        "-mfpu=vfp",
+        "-mtls-dialect=gnu",
+        "-O2",
+        "-Os",
+        "-O2",
+        "-O2",
+        "-Os",
+        "-fno-short-enums",
+        "-fbuilding-libgcc",
+        "-fno-stack-protector",
+        "-funwind-tables",
+        "-fPIC",
+        "-fno-inline",
+        "-fexceptions"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-27/load-alice-item-icon.c",
+      "functions": [
+        "LoadAliceItemIcon"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/effect-set-clear.c",
+      "functions": [
+        "EffectSetClear"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-cell-auction-set-gold.c",
+      "functions": [
+        "KeyCellAuctionSetGold"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/file-open-item-kind.c",
+      "functions": [
+        "FileOpenItemKind",
+        "FileOpenItemKind1"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/set-item-cool-time.c",
+      "functions": [
+        "SetItemCoolTime"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-13/get-formal-equation-val.c",
+      "functions": [
+        "getFormalEquationVal"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/fill-rect-shift-white.c",
+      "functions": [
+        "FillRectShiftWhite"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/init-drop-rate.c",
+      "functions": [
+        "InitDropRate"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/get-attack-range.c",
+      "functions": [
+        "getAttackRange"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-06/load-boss-ai-pattern.c",
+      "functions": [
+        "LoadBossAIPattern"
+      ],
+      "args": [
+        "-DLOAD_BOSS_AI_PATTERN_UNIT",
+        "-fno-ivopts"
+      ]
+    },
+    {
+      "source": "decomp/module-01/draw-sms-requestion.c",
+      "functions": [
+        "DrawSMSRequestion"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-14/draw-map-move-point.c",
+      "functions": [
+        "DrawMapMovePoint"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/key-upgrade-item.c",
+      "functions": [
+        "KeyUpgradeItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/get-dpad-func-val.c",
+      "functions": [
+        "GetDpadFuncVal"
+      ],
+      "args": [
+        "-fno-tree-pre",
+        "-fno-if-conversion"
+      ]
+    },
+    {
+      "source": "decomp/module-13/frame-go-short-cut-cool-time.c",
+      "functions": [
+        "FrameGoShortCutCoolTime"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-11/add-drop-item.c",
+      "functions": [
+        "AddDropItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-16/key-auction.c",
+      "functions": [
+        "KeyAuction",
+        "GetTelePortGold",
+        "GetEnemyTownTelePortGold",
+        "KeyEnemyTownTeleport",
+        "GetDungeonTelePortGold",
+        "KeyDungeonTelePort",
+        "DrawAuction",
+        "NPCCanTake"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-05/set-recall-trace-set.c",
+      "functions": [
+        "SetRecallTraceSet",
+        "DrawEntityInfo",
+        "GetStanceChangeSkillIndex",
+        "SetAttack"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-01/is-dont-move-entity.c",
+      "functions": [
+        "IsDontMoveEntity"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/gnu-thumb1-case-uqi.c",
+      "functions": [
+        "__gnu_thumb1_case_uqi"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/gnu-thumb1-case-uhi.c",
+      "functions": [
+        "__gnu_thumb1_case_uhi"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/gnu-thumb1-case-si.c",
+      "functions": [
+        "__gnu_thumb1_case_si"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/udivsi3.c",
+      "functions": [
+        "__udivsi3",
+        "__aeabi_uidivmod"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/divsi3.c",
+      "functions": [
+        "__divsi3",
+        "__aeabi_idivmod"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-idiv0.c",
+      "functions": [
+        "__aeabi_idiv0"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/clzsi2.c",
+      "functions": [
+        "__clzsi2"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-drsub.c",
+      "functions": [
+        "__aeabi_drsub",
+        "__aeabi_dsub",
+        "__adddf3",
+        "__aeabi_ui2d",
+        "__aeabi_i2d",
+        "__aeabi_f2d",
+        "__aeabi_ul2d",
+        "__aeabi_l2d"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-dmul.c",
+      "functions": [
+        "__aeabi_dmul",
+        "__aeabi_ddiv"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-d2iz.c",
+      "functions": [
+        "__aeabi_d2iz"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-d2f.c",
+      "functions": [
+        "__aeabi_d2f"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-frsub.c",
+      "functions": [
+        "__aeabi_frsub",
+        "__aeabi_fsub",
+        "__addsf3",
+        "__aeabi_ui2f",
+        "__aeabi_i2f",
+        "__aeabi_ul2f",
+        "__aeabi_l2f"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-fmul.c",
+      "functions": [
+        "__aeabi_fmul",
+        "__aeabi_fdiv"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/gesf2.c",
+      "functions": [
+        "__gesf2",
+        "__lesf2",
+        "__cmpsf2",
+        "__aeabi_cfrcmple",
+        "__aeabi_cfcmpeq",
+        "__aeabi_fcmpeq",
+        "__aeabi_fcmplt",
+        "__aeabi_fcmple",
+        "__aeabi_fcmpge",
+        "__aeabi_fcmpgt"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-f2iz.c",
+      "functions": [
+        "__aeabi_f2iz"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/restore-core-regs.c",
+      "functions": [
+        "__restore_core_regs",
+        "_Unwind_RaiseException",
+        "_Unwind_Resume",
+        "_Unwind_Resume_or_Rethrow",
+        "_Unwind_ForcedUnwind",
+        "_Unwind_Backtrace",
+        "__gnu_Unwind_Restore_VFP",
+        "__gnu_Unwind_Save_VFP",
+        "__gnu_Unwind_Restore_VFP_D",
+        "__gnu_Unwind_Save_VFP_D",
+        "__gnu_Unwind_Restore_VFP_D_16_to_31",
+        "__gnu_Unwind_Save_VFP_D_16_to_31",
+        "__gnu_Unwind_Restore_WMMXD",
+        "__gnu_Unwind_Save_WMMXD",
+        "__gnu_Unwind_Restore_WMMXC",
+        "__gnu_Unwind_Save_WMMXC"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/unwind-get-cfa.c",
+      "functions": [
+        "_Unwind_GetCFA",
+        "__gnu_Unwind_RaiseException",
+        "__gnu_Unwind_ForcedUnwind",
+        "__gnu_Unwind_Resume",
+        "__gnu_Unwind_Resume_or_Rethrow",
+        "_Unwind_Complete",
+        "_Unwind_DeleteException",
+        "_Unwind_VRS_Get",
+        "_Unwind_VRS_Set",
+        "__gnu_Unwind_Backtrace",
+        "__aeabi_unwind_cpp_pr0",
+        "__aeabi_unwind_cpp_pr1",
+        "__aeabi_unwind_cpp_pr2",
+        "_Unwind_VRS_Pop",
+        "selfrel_offset31",
+        "search_EIT_table",
+        "__gnu_unwind_get_pr_addr",
+        "get_eit_entry",
+        "restore_non_core_regs",
+        "_Unwind_decode_typeinfo_ptr.isra.0",
+        "__gnu_unwind_24bit.isra.1",
+        "_Unwind_DebugHook",
+        "unwind_phase2",
+        "unwind_phase2_forced",
+        "_Unwind_GetGR",
+        "_Unwind_SetGR",
+        "__gnu_unwind_pr_common"
+      ],
+      "profileArgs": [
+        "-mbionic",
+        "-mthumb",
+        "-march=armv5te",
+        "-mfloat-abi=soft",
+        "-mfpu=vfp",
+        "-mtls-dialect=gnu",
+        "-O2",
+        "-Os",
+        "-O2",
+        "-O2",
+        "-Os",
+        "-fno-short-enums",
+        "-fbuilding-libgcc",
+        "-fno-stack-protector",
+        "-funwind-tables",
+        "-fPIC",
+        "-fno-inline",
+        "-fexceptions"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/gnu-unwind-execute.c",
+      "functions": [
+        "__gnu_unwind_execute",
+        "__gnu_unwind_frame",
+        "_Unwind_GetRegionStart",
+        "_Unwind_GetLanguageSpecificData",
+        "_Unwind_GetDataRelBase",
+        "_Unwind_GetTextRelBase",
+        "next_unwind_byte",
+        "_Unwind_GetGR.constprop.0",
+        "unwind_UCB_from_context"
+      ],
+      "profileArgs": [
+        "-mbionic",
+        "-mthumb",
+        "-march=armv5te",
+        "-mfloat-abi=soft",
+        "-mfpu=vfp",
+        "-mtls-dialect=gnu",
+        "-O2",
+        "-Os",
+        "-O2",
+        "-O2",
+        "-Os",
+        "-fno-short-enums",
+        "-fbuilding-libgcc",
+        "-fno-stack-protector",
+        "-funwind-tables",
+        "-fPIC",
+        "-fno-inline",
+        "-fexceptions"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/gnu-ldivmod-helper.c",
+      "functions": [
+        "__gnu_ldivmod_helper",
+        "__gnu_uldivmod_helper"
+      ],
+      "profileArgs": [
+        "-mbionic",
+        "-mthumb",
+        "-march=armv5te",
+        "-mfloat-abi=soft",
+        "-mfpu=vfp",
+        "-mtls-dialect=gnu",
+        "-O2",
+        "-Os",
+        "-O2",
+        "-O2",
+        "-Os",
+        "-fno-short-enums",
+        "-fbuilding-libgcc",
+        "-fno-stack-protector",
+        "-funwind-tables",
+        "-fPIC",
+        "-fno-inline"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/libgcc/aeabi-ldivmod.c",
+      "functions": [
+        "__aeabi_ldivmod"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-24/color-change0.c",
+      "functions": [
+        "ColorChange0",
+        "ColorChange1",
+        "ColorChange2",
+        "ColorChange3",
+        "ColorChange4",
+        "ColorChange5",
+        "ColorChange6",
+        "ColorChange7",
+        "ColorChange8",
+        "ColorChange9",
+        "ColorChange10",
+        "ColorChange11",
+        "ColorChange12",
+        "ColorChange13",
+        "ColorChange14",
+        "ColorChange15",
+        "ColorChange16",
+        "ColorChange17",
+        "ColorChange18",
+        "ColorChange19",
+        "WINE_DrawImageFastest",
+        "WINE_DrawImageOuter",
+        "WINE_DrawImageFaster",
+        "WINE_DrawImageFaster_Buf4",
+        "WINE_DrawImageTest",
+        "WINE_DrawAlphaOBJ",
+        "WINE_DrawImageEffect",
+        "WINE_DrawImageEffect_refrection",
+        "WINE_DrawImageEffect_indexed",
+        "WINE_DrawImageEffectScale",
+        "WINE_DrawImageColor",
+        "WINE_DrawImageColor_indexed",
+        "WINE_DrawImage",
+        "WINE_DrawImageGray",
+        "WINE_DrawImageFade",
+        "WINE_DrawImagePTC",
+        "WINE_DrawImageFastestScale",
+        "WINE_DrawImageFasterScale2x",
+        "WINE_DrawImageColor_indexedScale2x",
+        "WINE_DrawImageEffect_indexedScale2x",
+        "WINE_DrawImage24Effect",
+        "WINE_DrawImage24Fastest",
+        "WINE_DrawImage24",
+        "WINE_DrawImage8Mask24",
+        "WINE_DrawImage24test",
+        "WINE_DrawImage24alpha",
+        "WINE_DrawImage24coloralpha",
+        "WINE_DrawImage24Fastest_interp",
+        "WINE_DrawImageFaster_interp",
+        "WINE_DrawImageFaster_Indexed_interp",
+        "WINE_DrawAlphaMap",
+        "WINE_DrawAlphaMapR",
+        "WINE_DrawAlphaMap_interp",
+        "WINE_DrawImageVector",
+        "DrawImageScale_biLinear",
+        "DrawImageScale_biLinear2",
+        "DrawImageScale_MyInterpolation"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-29/mc-grp-get-screen-frame-buffer.c",
+      "functions": [
+        "MC_grpGetScreenFrameBuffer",
+        "MC_grpInitContext",
+        "MC_grpCreateOffScreenFrameBuffer",
+        "MC_grpGetDisplayInfo",
+        "MC_grpSetContext",
+        "MC_knlDefTimer",
+        "MC_knlSetTimer",
+        "MC_grpCopyFrameBuffer",
+        "MC_grpFlushLcd",
+        "MC_knlGetResourceID",
+        "MC_knlGetResourceID_test",
+        "MC_knlAlloc",
+        "MC_knlCalloc",
+        "MC_knlFree",
+        "MC_knlGetResource",
+        "MC_grpGetPixelFromRGB",
+        "MC_grpGetImageProperty",
+        "MC_grpGetImageFrameBuffer",
+        "MC_knlGetFreeMemory",
+        "MC_knlGetTotalMemory",
+        "MC_mdaSetMuteState",
+        "MC_knlCurrentTime",
+        "MC_grpDestroyOffScreenFrameBuffer",
+        "MC_fsWrite",
+        "_Z14MC_fsAvailablev",
+        "_Z9MC_fsListPaS_ll",
+        "MC_fsRead",
+        "MC_fsRemove",
+        "_Z10MC_fsMkDirPal",
+        "MC_fsTell",
+        "MC_fsClose",
+        "_Z12MC_fsIsExistPal",
+        "MC_fsSeek",
+        "MC_mdaVibrator",
+        "MC_miscBackLight",
+        "MC_knlExit",
+        "OEMC_knlExecuteEx",
+        "OEMC_grpChangeDisplaySettings",
+        "OEMC_grpSupportDisplayModes",
+        "MC_knlGetSystemProperty",
+        "MC_mdaClipCreate",
+        "MC_mdaClipPutData",
+        "MC_mdaClipSetVolume",
+        "MC_mdaPlay",
+        "MC_mdaStop",
+        "MC_netConnect",
+        "MC_netClose",
+        "MC_netSocketClose",
+        "MC_netSocketConnect",
+        "MC_utilHtons",
+        "MC_utilInetAddrInt",
+        "MC_netSocket",
+        "MC_netSocketWrite",
+        "MC_netSocketRead",
+        "WINE_printf"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-04/init-enemy-town.c",
+      "functions": [
+        "InitEnemyTown",
+        "StartEnemyTown",
+        "SetEnemyTownGenPoint",
+        "LoadEnemyTown",
+        "LoadEnemyTownImage",
+        "EnemyTownClear",
+        "FreeEnemyTownImage",
+        "OperateEnemyTown",
+        "DrawEnemyTownBase",
+        "DrawEnemyTownItem",
+        "BuyEnemyTownItem",
+        "KeyEnemyTownItem",
+        "TouchEnemyTownItem"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-04/draw-enemy-town-ui.c",
+      "functions": [
+        "DrawEnemyTownUI",
+        "DrawEnemyTownClear"
+      ],
+      "args": [
+        "-fno-crossjumping"
+      ]
+    },
+    {
+      "source": "decomp/module-04/key-enemy-town-clear.c",
+      "functions": [
+        "KeyEnemyTownClear",
+        "TouchEnemyTownClear",
+        "getEnemyTownName"
+      ],
+      "args": []
+    },
+    {
+      "source": "decomp/module-09/load-text.c",
+      "functions": [
+        "LoadText",
+        "LoadFont",
+        "getNormalColor",
+        "getNormalColor4",
+        "TextDrawFont",
+        "PutHan",
+        "PutEng",
+        "str_len",
+        "str_width",
+        "TextDraw",
+        "TextDrawBold",
+        "TextDrawSentence",
+        "TextDraw_OL",
+        "TextDraw_S",
+        "TextDraw_F",
+        "TextDrawSlice",
+        "str_widthA",
+        "NextWord_width",
+        "TextDrawMultiLine",
+        "getNextLine",
+        "getLineCount",
+        "getBottomletter"
+      ],
+      "args": []
+    }
+  ]
+}

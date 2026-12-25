@@ -1,0 +1,10 @@
+id = quest_chro_rewards
+symbol = WINE_MOD_QUEST_CHRO
+name = Quest Chro rewards
+description = Earn Chro from quests; repeatables pay only once.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 4
+native_builtin = mod.c

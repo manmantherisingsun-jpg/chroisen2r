@@ -1,0 +1,9 @@
+id = half_price_chro
+name = Half-price Chro shop
+description = Everything in the Chro shop costs half.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 40
+script = main.lua

@@ -1,0 +1,13 @@
+id = controller_support
+symbol = WINE_MOD_CONTROLLER
+name = Game controllers
+description = Use a gamepad. Directions and buttons follow the original touch actions.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 9
+default_desktop = on
+default_web = on
+setting = rebind action - "Rebind controls" "Change controller Press and Hold buttons." binding=controller legacy=controller_rebind symbol=WINE_MOD_REBIND_CONTROLLER
+native_builtin = mod.c

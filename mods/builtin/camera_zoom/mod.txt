@@ -1,0 +1,12 @@
+id = camera_zoom
+symbol = WINE_MOD_CAMERA_ZOOM
+name = Camera zoom
+description = Five zoom presets and a separate zoom slider.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 6
+setting = percent slider 200 "Zoom" min=50 max=200 step=5 unit=% binding=camera legacy=camera_zoom_percent symbol=WINE_MOD_CAMERA_PERCENT
+setting = fill_rooms toggle off "Fill small rooms" "In houses, castles, caves and dungeon rooms like them, zoom in so the room fills the screen. Outdoors keeps your zoom." legacy=camera_zoom_fill_rooms symbol=WINE_MOD_CAMERA_ROOMS
+native_builtin = mod.c
