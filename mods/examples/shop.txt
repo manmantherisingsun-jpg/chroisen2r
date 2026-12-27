@@ -1,0 +1,7 @@
+# append to port/mods/replays/mods-field.txt at 800x480
+tap 596 34
+tick 150
+shot shop
+tap 304 32
+tick 60
+shot books

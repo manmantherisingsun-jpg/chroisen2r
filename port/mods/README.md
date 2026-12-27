@@ -9,4 +9,4 @@ this runs the mods in `mods/builtin/` on the port. [docs/modding.md](../../docs/
 - `input-*.c`: keyboard, controller and button hints
 - `replays/`: scripted runs for single mods
 
-with a mod off, its code isn't called. with all mods off, every hook hands back the original value.
+a switched-off C mod still registers its handlers. the port skips those handlers and skips loading switched-off Lua scripts. `--no-mods` skips the whole loader.

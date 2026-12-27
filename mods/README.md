@@ -1,10 +1,10 @@
 # mods
 
-optional changes to the game. most start off. controller support, keyboard shortcuts and button hints start on for PC. you turn them on and off in the Mods menu.
+optional changes to the game. most start off. controller support, keyboard shortcuts and button hints start on for PC. use SYSTEM > Mods and restart the game.
 
 - `api/`: what a mod may do. `chroisen2r_mod.h` is the one to read first
 - `builtin/`: the 21 mods in this repo. 20 work; `online_services` is a placeholder the port doesn't build
-- `examples/`: two small ones to copy from, one Lua and one C
+- `examples/`: try [half price](examples/half_price_chro/), [a slider](examples/price_cap/) or [a map log](examples/map_log/) in Lua, or [a map notice](examples/map_notice/) in C
 
 [docs/modding.md](../docs/modding.md) shows how to write one. `pnpm mods:check` checks the packages.
 

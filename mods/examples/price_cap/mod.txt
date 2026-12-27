@@ -1,0 +1,10 @@
+id = price_cap
+name = Price cap
+description = Limit what an item can cost in Chro.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 42
+setting = limit slider 3 "Most Chro per item" min=1 max=10 step=1
+script = main.lua

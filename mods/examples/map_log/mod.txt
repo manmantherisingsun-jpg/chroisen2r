@@ -1,0 +1,9 @@
+id = map_log
+name = Map log
+description = Count map changes this run in the terminal.
+version = 1
+author = chroisen2r
+adapter = 2
+default = off
+order = 43
+script = main.lua

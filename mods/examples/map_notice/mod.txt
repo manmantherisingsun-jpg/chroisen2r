@@ -1,6 +1,6 @@
 id = map_notice
 name = Map notice
-description = Counts the maps you enter and tells you.
+description = Count map changes and show a notice.
 version = 1
 author = chroisen2r
 adapter = 2

@@ -1,6 +1,6 @@
 id = half_price_chro
 name = Half-price Chro shop
-description = Everything in the Chro shop costs half.
+description = Halve item prices in Chro, rounding up.
 version = 1
 author = chroisen2r
 adapter = 2

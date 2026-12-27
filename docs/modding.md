@@ -1,101 +1,147 @@
 # modding
 
-a mod is a folder in `mods/builtin/`. the port loads it when the game starts. the game code never knows a mod exists: the port stops at certain moments, called hooks, and asks each enabled mod.
+start with [make a mod](make-a-mod.md) for a working example. [the built-ins](../mods/README.md) show what you can already change.
 
-today a mod has to be built into the port. there's no folder where players can drop one in yet, and mods can't replace the game's text or art files.
+## where are my mods?
 
-## what's in a mod
+every build knows a fixed set of ids. dropping a new folder next to the game won't register it. add it to the source under `mods/builtin/<id>/` and rebuild. on Android, rebuild the app too.
 
-```text
-mods/builtin/<id>/
-  mod.txt      name, description, default and settings
-  main.lua     a Lua script, or
-  mod.c        a C file
-  README.md    what it does
-```
+- **Windows**. look for `mods\builtin` beside the executable.
+- **Linux**. look beside the executable in `mods/builtin/`. packaged builds can use `../share/chroisen2r/mods/builtin/` relative to the executable.
+- **Android**. the app copies `assets/exact/<id>/` from its own APK into private `files/builtin/<id>/` at startup. it doesn't load scripts from shared storage or imported saves.
 
-`<id>` is lowercase with underscores, and the same as `id` in `mod.txt`. a mod is Lua or C, not both. use Lua for rules (prices, drops, pickups) and C for drawing and input.
+on both desktop systems the launcher tries the folder beside the executable, then the share path, then `mods/builtin` in the working directory. `C2R_MODS_DIR` overrides the search. running the engine directly with `--apk` uses the working directory's `mods/builtin` unless you pass `--mods-dir DIR`. point it at the folder **containing** the mod folders.
 
-never made one? [make-a-mod.md](make-a-mod.md) goes from nothing to a working Lua mod in five steps. this page is the full list.
+## turn it on
 
-## trying a mod
+open SYSTEM > Mods (F10 on PC). switch the mod on and restart the game. use the settings button on its row to change a value. a running mod sees the change the next time it reads that setting. choices go in `mods.dat` beside the saves.
 
-`--mod <id>=1` turns a mod on for one run, and `--mod <id>.<setting>=<value>` changes a setting. in the game, use the Mods menu; it saves your choices in `mods.dat` next to your saves.
+with `--apk`, try `--mod price_cap=1 --mod price_cap.limit=2` for one run after building in the example. `--mod-store` takes the same assignments and saves them. `--no-mods` skips the loader entirely.
 
-## a C mod
+run from a terminal with `-v`. look for `mods:` lines with your id, settings and the handler count. Lua's `print` goes to standard output. errors go to standard error. on Android the game log is in private `files/logs/exact.log`. debugging is easiest on the desktop.
 
-`mods/examples/map_notice/` counts the maps you enter and shows a message. copy the folder to `mods/builtin/`, then in `port/mods/port-mods.c` add `X(map_notice)` to `NATIVES` and `"map_notice"` to `supported`. a C file starts by defining `C2R_BUILTIN_ID` as its own id.
-
-C mods include only `mods/api/chroisen2r_mod.h` and their own headers. they never touch the game's structs directly. start with that header: it has every struct and function a mod can use.
+- missing id? check the working directory and both lists. `pnpm mods:check` checks packages under `mods/builtin`, not scripts in `examples`.
+- `load` errors usually mean a missing file or bad Lua. `run` means the script failed at startup. either leaves it off. a callback error names the hook. a failed filter keeps the value it received.
+- quiet hook? check spelling. unknown names can register without ever running. turn off other mods that use the same hook when testing.
 
 ## mod.txt
 
+use [price_cap](../mods/examples/price_cap/mod.txt) as a template. give each mod a `README.md` too.
+
 ```text
-id = half_price_chro
-name = Half-price Chro shop
-description = Everything in the Chro shop costs half.
+id = price_cap
+name = Price cap
+description = Limit what an item can cost in Chro.
 version = 1
-author = you
+author = chroisen2r
 adapter = 2
 default = off
-order = 40
+order = 42
+setting = limit slider 3 "Most Chro per item" min=1 max=10 step=1
 script = main.lua
 ```
 
-- `script` or `native_builtin` names the file to run.
-- `default_desktop` overrides `default` on PC and on the web. Android and iOS use `default`. the checker also accepts `default_android`, `default_ios` and `default_web`, but the port doesn't read them yet.
-- `setting` adds an option to the menu:
+the first seven fields are required. match the folder name exactly. start ids and setting names with a lowercase letter, then use lowercase letters, digits or underscores. stay within 39 bytes for ids and 31 for setting names. put comments on their own lines starting with `#`.
+
+- use `script = main.lua` for Lua or `native_builtin = mod.c` for C. the loader always looks for `main.lua` even if the checker accepts another filename.
+- `order` sorts the menu and the manifest list in the tools. handlers run in registration order, C before Lua. the checker accepts `adapter` 1 and 2. use 2.
+- `default_desktop = on` overrides `default` on PC and web. the engine uses `default` on Android and iOS. the checker also accepts `default_android`, `default_ios` and `default_web`. those don't override the engine.
+- `requires = keyboard_shortcuts, controller_support` checks dependencies for missing ids and cycles. it won't turn them on. `network = required` is for the online placeholder. offline builds leave out its C source.
+- `symbol` on a mod or setting is a unique uppercase C name for tools. leave it out for new mods.
+
+### settings
 
 ```text
-setting = range slider 100 "Range" min=50 max=200 step=10
 setting = sound toggle on "Sound" "Play a sound on pickup."
 setting = look choice 0 "Look" "How it looks." "Plain|Fancy"
 ```
 
-the built-in mods also carry `symbol`, `adapter` and, on settings, `binding=`, `legacy=` and `unit=`. the checker wants `adapter = 2` for a mod with code. the port reads none of them, so leave the others out of your own mod.
+after `setting =` put a name, kind, default and quoted label. a quoted description is optional. choices start at 0. the desktop menu fits eight labels of up to 31 bytes each. put their labels last, separated by `|`. a slider needs nonnegative integer bounds and a positive step. the default must land on a step.
+
+the built-ins also use `unit=`, `legacy=` and `binding=`. see [keyboard shortcuts](../mods/builtin/keyboard_shortcuts/mod.txt) for an `action` with default `-`. those buttons need menu code. adding a binding won't create a new Lua event.
+
+the engine has room for 48 mods, 12 settings each and 128 handlers in total, including at most 64 Lua handlers. register handlers at startup.
 
 ## Lua
 
-the script gets its mod table as `...`:
+the script gets its own table as `...`. each script has its own Lua state. the snippets below show separate ideas. some change the game or write to a save. use a fresh saves directory and try one at a time. they share `local mod = ...`.
 
 ```lua
-local mod = ...
-mod.on("level_up", function() game.message("Nice!") end)
-mod.filter("shop_price", function(price, item_id) return price end)
+print(mod.id)                         -- folder name
+mod.data.visits = 0                   -- memory for this run
+print(mod.settings.limit)             -- read a setting
+print(mod.setting("limit"))           -- always a number
+print(mod.random())                   -- 0 inclusive to 1 exclusive
 ```
 
-- `mod.on(event, fn)` runs when something happened.
-- `mod.filter(name, fn)` gets the original value and returns the one to use.
-- `mod.settings.<name>` reads a setting. toggles are true or false, choices count from 0.
-- `mod.random()` gives a number from 0 to 1 without touching the game's own random numbers.
-- `game.message(text)`, `game.notice(text, color)`, `game.try_pickup(range)` and `game.save()` do things in the game. `game.add_chro(n)` works while `enemy_killed` or `quest_completed` is running.
+`mod.settings` gives a boolean whenever the maximum is 1, even for a choice with two labels. use `mod.setting` if you need the index. a missing setting reads as 0. the random sequence starts from the id each run and leaves the game's dice alone. only `chro_purchase_limits` gets its `mod.data` counts loaded and saved per slot.
 
-an error in a script is printed to the terminal and the original value is kept. there's no file access.
+### events
 
-| event                                       | what you get                                                                                                             |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `tick`                                      | `frame`                                                                                                                  |
-| `frame`                                     | `now_ms`, `loaded`, `menu`, `popup`, `dungeon_active`                                                                    |
-| `map_changed`, `level_up`, `quest_rewarded` | nothing extra                                                                                                            |
-| `quest_completed`                           | nothing extra in Lua yet. C mods get `side`, `id` and `first_time`                                                       |
-| `shop_bought`                               | `item_id`, `tab`, `row`                                                                                                  |
-| `enemy_killed`                              | `enemy_id`, `level`, `x`, `y`, `boss`, `kind`, `player_level`. only sent while the built-in Chro monster drops mod is on |
+`mod.on` gets an event name and a function. the function gets a fresh table. these examples show every field Lua receives. changing it won't change the game.
 
-| filter                          | the value, then extra arguments                                                                                   |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `shop_price`                    | the price, then the item id                                                                                       |
-| `shop_can_buy`                  | the item id, then tab and row. return true or false. only asked while the built-in Chro purchase limits mod is on |
-| `strengthen_animation`          | 1 to play it, 0 to skip it                                                                                        |
-| `strengthen_protection_default` | which answer starts selected                                                                                      |
-| `hotbar_switch_animation`       | 1 to slide the hotbar to the next page, 0 to switch right away                                                    |
-| `death_menu_rows`               | which rows show, then the number of Recovery Books                                                                |
-| `storage_file`                  | 0 for shared storage or 1 for one per save, then the slot                                                         |
+```lua
+mod.on("tick", function(e) print(e.frame) end)
+mod.on("frame", function(e)
+  print(e.now_ms, e.loaded, e.menu, e.popup, e.dungeon_active)
+end)
+mod.on("map_changed", function() game.message("New map") end)
+mod.on("level_up", function() game.notice("Nice!", 2) end)
+mod.on("quest_completed", function() print(game.add_chro(1)) end)
+mod.on("quest_rewarded", function() print("Reward") end)
+mod.on("shop_bought", function(e) print(e.item_id, e.tab, e.row) end)
+mod.on("enemy_killed", function(e)
+  print(e.enemy_id, e.level, e.x, e.y, e.boss, e.kind, e.player_level)
+end)
+mod.on("drop_tick", function() game.try_pickup(1) end)
+```
 
-C mods get the same events and filters, and more for drawing, input, the camera and the merchant. `port/mods/` is where they're sent from.
+- `tick` starts at 0. `frame` follows it. the clock is in milliseconds. menu 2 is the field. `loaded`, `popup` and `dungeon_active` are booleans. the first field sample sets the map and level to compare against.
+- messages take short ASCII text (127 bytes). `notice` lets you pick a color. 2 is the usual save message color.
+- `add_chro` accepts positive amounts during quest completion or an enemy kill. true means the request was accepted. the wallet write comes later and a quest can only pay once. kill events need Chro monster drops on. `enemy_id` and `kind` both carry the type. type 13 sets `boss` to true.
+- `drop_tick` runs during drop processing. range 0 uses the usual reach, 1 uses 96 and 2 uses 160. only the built-in auto pickup gets its `tick` redirected here with a frame number.
+- `if game.save() then game.message("Saved") end` tries a real save. use a spare slot. it returns false outside the field, in a dungeon or when saving is blocked.
 
-## house rules
+the [other events](modding-c.md) also accept Lua listeners, but give them empty tables. for example, `mod.on("present", function() print("shown") end)` prints a line on each presentation. drawing needs C.
 
-- new mods start off. with every mod off, the game behaves like the original.
-- keep a mod's data out of the character saves.
-- if a hook you need doesn't exist, add a general one to `port/mods/`, not one that knows your mod's name.
-- no art, sound or text from your APK in a mod.
+### filters
+
+`mod.filter` gets a name and a function. the first argument is the current value, including earlier filters' changes. return an integer, true (1) or false (0). returning nil leaves it alone. only the first result counts.
+
+```lua
+mod.filter("shop_price", function(price, item_id) return (price + 1) // 2 end)
+mod.filter("shop_can_buy", function(value, tab, row) return value end)
+mod.filter("strengthen_animation", function(play) return 0 end)
+mod.filter("strengthen_protection_default", function(yes) return 1 end)
+mod.filter("hotbar_switch_animation", function(slide) return 0 end)
+mod.filter("death_menu_rows", function(mask, books)
+  if books == 0 then return mask & 13 end
+end)
+mod.filter("storage_file", function(mode, slot) return 1 end)
+```
+
+prices are in Chro. the buy check starts with the item icon id and only runs with Chro purchase limits on. its built-in filter returns a boolean, so later filters may already see 0 or 1. zero refuses the sale. the animation switches use 0 to skip. the protection prompt uses 1 for yes. clearing bit 1 hides the Recovery Book row. storage mode 1 selects a file per slot, 0 the shared file.
+
+these hooks also take integers. the examples pass the current value through so you can log the arguments first.
+
+```lua
+mod.filter("game_tick_period_ms", function(ms, menu, speed, base, delay, field, panel) return ms end)
+mod.filter("attack_repeat", function(path, frame) return path end)
+mod.filter("input_shortcuts", function(enabled, controller) return enabled end)
+mod.filter("input_device", function(enabled, device) return enabled end)
+mod.filter("binding_prompt_mode", function(mode) return mode end)
+mod.filter("hud_mask", function(mask, menu) return mask end)
+mod.filter("camera_scale", function(percent, width, height, menu, option) return percent end)
+mod.filter("options_write", function(write) return write end)
+```
+
+- the field timer accepts a positive period no longer than the original. speed runs from 0 to 6. the base plus signed delay gives the original period. field eligibility and the closed-panel flag are integers.
+- attack repeat uses 0 for none, 1 for keyboard, 2 for controller and 3 for touch where supported. shortcuts asks about keyboard (0). device 0 means gamepad. nonzero enables either switch.
+- prompt modes are 0 off, 1 touch, 2 controller and 3 keyboard. clearing the low bit of the HUD mask hides the directional pad.
+- camera scale takes 1 to 10000 percent. stick close to the usual zoom to keep the picture in bounds. a nonzero write allows a pending camera option save.
+
+## limits
+
+Lua has base, table, string and math. there's no file access, package loader, OS or debug library. `load`, `loadfile`, `dofile` and `string.dump` are removed. scripts run on the game thread. an endless loop will hang it. only build code you trust.
+
+use [C](modding-c.md) for drawing or input. keep private game structs and character save buffers out of mods. don't pack game files or replace the game's art or text. if you need another hook, add a general one in `port/mods/`. keep the original behaviour with mods off.

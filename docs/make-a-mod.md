@@ -1,8 +1,8 @@
 # make a mod
 
-ten minutes, one small file. you'll make everything in the Chro shop cost half, see it work, then change it into your own.
+let's cut the price of a Recovery Book from 2 Chro to 1. all you need is a working build and a few lines of Lua.
 
-you need a port that builds. if `pnpm port:replay` ends with PASS, you're good. if not, start with [building.md](building.md).
+start with [building.md](building.md). run these commands from the repo root on Linux. we'll use the 64-bit build. if you built for 32 bits, leave out `--arch x86_64` and use `release` in place of `x86_64-release`.
 
 ## 1. copy the example
 
@@ -10,7 +10,7 @@ you need a port that builds. if `pnpm port:replay` ends with PASS, you're good. 
 cp -r mods/examples/half_price_chro mods/builtin/
 ```
 
-the folder has a `mod.txt` with the name and the default, a `main.lua` with the code, and a `README.md`. this is all of `main.lua`:
+open `main.lua` in your new copy. here's the whole filter.
 
 ```lua
 local mod = ...
@@ -19,32 +19,62 @@ mod.filter("shop_price", function(price, item_id)
 end)
 ```
 
-the game wants to know a price, your function gets the original one and gives back another.
+the shop calls this when it loads an item. `//` rounds down, so we add one first. a price of 3 becomes 2. the first tab sells Chro itself and stays the same.
 
-## 2. tell the port it exists
+## 2. register it
 
-mods are built into the port for now. open `port/mods/port-mods.c` and add `"half_price_chro"` to two lists: `supported` and `scriptMods`.
-
-## 3. build and look
+in [port/mods/port-mods.c](../port/mods/port-mods.c), find the line starting with `static const char *const supported[]`. put `"half_price_chro",` just after the opening brace. do the same in `scriptMods[]`. keep the quotes and the comma.
 
 ```sh
 pnpm mods:check
-pnpm port:build
-out/port/release/chroisen2-port --apk inputs/original/chroisen2-1.0.6.apk --mod half_price_chro=1
+pnpm port:build --arch x86_64
 ```
 
-load a save and open the Chro shop. the first tab sells Chro itself and stays the same, so look at the others: a Recovery Book costs 1 Chro instead of 2. `--mod half_price_chro=1` turns the mod on for this run; in the game it's a switch in the Mods menu.
+rebuild when you change the lists or C code. you can edit the copy of `main.lua` in `mods/builtin/` and just start the program again.
 
-## 4. make it yours
+## 3. try it
 
-copy the folder again under your own name, with lowercase letters and underscores. use that same name for `id` in `mod.txt`, and add it to the same two lists. then try something:
+```sh
+game=out/port/x86_64-release/chroisen2-port
+apk=inputs/original/chroisen2-1.0.6.apk
+trial=$(mktemp -d)
+"$game" --apk "$apk" --saves "$trial/saves" --mod half_price_chro=1 -v
+```
 
-- `mod.on("level_up", function() game.message("Nice!") end)` shows a message when you level up.
-- `mod.random()` gives you luck without touching the game's own dice.
-- a `setting = ` line in `mod.txt` gives your mod a slider or a switch in the menu.
+this gives you fresh saves. start a game, walk out of the house and finish the town scene. open the Chro shop and look at the second tab. the Recovery Book should cost 1. change `=1` to `=0` and try again to see the old price.
 
-[modding.md](modding.md) lists every event, filter and setting, and how to write a mod in C when Lua can't reach what you need.
+### without a window
+
+skip the last command above. keep the variables and run this in the same terminal. it plays through to town and opens the second tab.
+
+```sh
+cat port/mods/replays/mods-field.txt mods/examples/shop.txt > "$trial/shop.txt"
+"$game" --apk "$apk" --saves "$trial/on" --out "$trial/shots" \
+  --script "$trial/shop.txt" --mod half_price_chro=1 -v
+```
+
+open `$trial/shots/books.png` to see the price. look for `mods: half_price_chro on` in the terminal. to see the actual numbers, add `print(item_id, price, (price + 1) // 2)` just above the return in the built-in copy. rerun with a fresh saves folder. the first row should read `869  2  1`.
+
+## 4. change it
+
+```sh
+cp -r mods/examples/price_cap mods/examples/map_log mods/builtin/
+```
+
+put `"price_cap", "map_log",` at the start of the same two lists. run the two commands from step 2 again.
+
+- [price_cap](../mods/examples/price_cap/) adds a slider in `mod.txt`. its filter reads `mod.settings.limit`. cheaper items keep their price.
+- [map_log](../mods/examples/map_log/) listens for a change of map. it counts changes in memory and prints the count. the first map doesn't count.
+
+```sh
+"$game" --apk "$apk" --saves "$trial/cap" --out "$trial/capped" \
+  --script "$trial/shop.txt" --mod price_cap=1 --mod price_cap.limit=1 --mod map_log=1 -v
+```
+
+look for `map_log` and a count, then `price_cap` lines with the item id, old price and new price. try a limit of 3 in a fresh saves folder. a price of 2 should now stay 2.
 
 ## 5. share it
 
-send a pull request. two rules: a new mod starts off, and it has no art, sound or text from the game in it. [CONTRIBUTING.md](../CONTRIBUTING.md) has the rest.
+pick a new folder name and use it for `id` and both registrations. keep `default = off`. include your README and the changes to the lists in a pull request. say how to try it and what changes with it off. leave out the APK, saves and anything copied from the game, even text. see [contributing](../CONTRIBUTING.md) for the checks and license.
+
+[modding.md](modding.md) covers the menu, errors and the hooks you can use.

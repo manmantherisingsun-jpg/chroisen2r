@@ -15,10 +15,11 @@ static void on_map_changed(void *payload, void *user) {
     if (!every || maps % every)
         return;
     snprintf(text, sizeof text, "Maps entered: %u", maps);
+    puts(text);
     api->c2r_game_message(text);
 }
 
-/* The port calls this once at start, only when the mod is on. Return 0 when all is well. */
+/* The port calls this once at start, even when switched off. Return 0 when all is well. */
 int chroisen2r_mod_init(const C2rModApi *api) {
     if (!api || api->version != CHROISEN2R_MOD_API_VERSION)
         return 1;

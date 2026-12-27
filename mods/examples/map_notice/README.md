@@ -1,3 +1,3 @@
 # Map notice
 
-A C example: it counts the maps you enter and shows a message. It has one setting, so you can see how those work. [docs/modding.md](../../../docs/modding.md) shows how to build it in.
+This example counts map changes and prints each notice in the terminal. The game also tries to show the notice on screen. A scene can cover it. Set the slider to 2 to get a notice every other change. [The C guide](../../../docs/modding-c.md) shows how to build it in.
