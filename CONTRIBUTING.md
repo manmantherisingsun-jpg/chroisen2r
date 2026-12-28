@@ -11,6 +11,8 @@ you don't have to know C to help. pick what fits:
 
 keep changes small and say what they fix. for a bug, include the steps to reproduce it and how you checked the fix. never include APKs, game art or sound, saves or signing keys, not even in an issue.
 
+nobody pushes to `main` directly. make a fork or a branch, open a pull request, and it goes in once it's been looked at. one thing per pull request is easiest to say yes to.
+
 by sending a change to `port/`, `mods/`, `tools/` or `docs/` you agree to share it under the [MIT license](LICENSE).
 
 ## before you send it

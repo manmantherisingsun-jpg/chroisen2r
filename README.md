@@ -37,7 +37,7 @@ pnpm port:run
 | ----------------------------------------------------- | ------------------------------------------------- |
 | source for all 1,432 functions of the game's library  | the APK, or anything unpacked from it             |
 | the port: window, sound, input, launcher, menus       | the game's art, music, sound, maps and story text |
-| 20 working mods, a mod API and two examples to copy   | ready-made builds or downloads                    |
+| 20 working mods, a mod API and four examples to copy  | ready-made builds or downloads                    |
 | the tools that build it and check it against your APK | anyone's saves                                    |
 
 one gray spot: some short texts and small number tables from the original library are inside the C, because the bytes can't match without them. a test of the bulk sell mod also lists which quest needs which item (71 rows of ids, no text).
@@ -57,7 +57,7 @@ and one thing you'll see as soon as you open a file: `#ifdef C2R_PORT`. the byte
 | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | `decomp/`      | the original game as C code, all 1,432 functions ([how it's laid out](decomp/README.md))                                                 |
 | `port/`        | what makes it run on PC and Android: window, sound, input, launcher, menus, mod loader                                                   |
-| `mods/`        | the mod API, the built-in mods and two examples ([mods/README.md](mods/README.md))                                                       |
+| `mods/`        | the mod API, the built-in mods and four examples ([mods/README.md](mods/README.md))                                                      |
 | `tools/`       | the build and the byte check                                                                                                             |
 | `docs/`        | guides: [building](docs/building.md), [the byte check](docs/decomp.md), [your first mod](docs/make-a-mod.md), [modding](docs/modding.md) |
 | `third_party/` | Lua, and the license text of every outside library                                                                                       |
