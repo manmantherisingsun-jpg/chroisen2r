@@ -1,0 +1,41 @@
+name: M42 Marketplace Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11.26.0
+
+      - name: Inspect build requirements
+        run: |
+          java -version
+          node --version
+          pnpm --version
+          git log -1 --oneline
+          cat package.json
+          cat tools/src/port-android.ts
+          ls -la port/android/project
+          echo "M42 PREFLIGHT COMPLETE"
